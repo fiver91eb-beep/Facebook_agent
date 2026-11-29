@@ -192,42 +192,6 @@
     "status": "pending"
   },
   {
-    "title": "Glenn makes 'free ball' history in WBBL after Dottin timed out",
-    "url": "https://www.bbc.co.uk/sport/cricket/videos/cqglrnk7dgdko?at_medium=RSS&at_campaign=rss",
-    "summary": "Watch the moment England's Sarah Glenn makes history in the women's Big Bash League as she bowls at an empty set of stumps with a 'free ball', to dismiss Deandra Dottin after the batter was ruled to have taken too long to face the delivery.",
-    "category": "cricket",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-11-26T10:03:36+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 4.91,
-    "status": "pending"
-  },
-  {
-    "title": "Litchfield stars as Thunder beat Strikers in record run-fest",
-    "url": "https://www.cricinfo.com/ci/content/story/1564298.html?ex_cid=OTC-RSS",
-    "summary": "Litchfield made 121 not out as Thunder held on against Strikers in WBBL record 473-run thriller at North Sydney Oval",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T09:09:41+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 4.89,
-    "status": "pending"
-  },
-  {
-    "title": "Weatherald presses for a Test recall as SA battle back against Victoria",
-    "url": "https://www.cricinfo.com/ci/content/story/1564228.html?ex_cid=OTC-RSS",
-    "summary": "SA opener finished 72 not out at stumps on day three, following on from his opening day century and his 142 in the previous round against NSW",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T08:49:44+00:00",
-    "collected_at": "2026-11-26T08:57:11.993898+00:00",
-    "trend_score": 3.5,
-    "status": "pending"
-  },
-  {
     "title": "The local boy aiming to be at the heart of Cardiff City's derby aims",
     "url": "https://www.bbc.co.uk/sport/football/articles/cq23jpng4gy9o?at_medium=RSS&at_campaign=rss",
     "summary": "The Wales midfielder, central to Cardiff's change in fortunes, grew up in a Swansea-supporting area and has been the focal point of a Wales debate.",
@@ -249,6 +213,18 @@
     "published_at": "2026-11-27T08:25:44+00:00",
     "collected_at": "2026-11-27T08:57:56.373644+00:00",
     "trend_score": 3.49,
+    "status": "pending"
+  },
+  {
+    "title": "Crocombe final over trumps Marsh ton as England seal series",
+    "url": "https://www.cricinfo.com/ci/content/story/1564671.html?ex_cid=OTC-RSS",
+    "summary": "Australia captain smashes 119 off 57 but finds little support as visitors recover from poor start with bat",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-11-29T12:17:42+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 3.48,
     "status": "pending"
   },
   {
@@ -396,6 +372,18 @@
     "status": "pending"
   },
   {
+    "title": "Adelaide Strikers knocked out off last ball after Lee's 98",
+    "url": "https://www.cricinfo.com/ci/content/story/1564621.html?ex_cid=OTC-RSS",
+    "summary": "Brisbane Heat will play in the WBBL finals after last-placed Hobart Hurricanes chased down 217",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-11-29T09:24:14+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 3.4,
+    "status": "pending"
+  },
+  {
     "title": "Football Daily",
     "url": "https://www.bbc.co.uk/sounds/play/p0pqb0nm?at_medium=RSS&at_campaign=rss",
     "summary": "Everton welcome Liverpool in the 249th derby and Steven Gerrard gives his thoughts.",
@@ -417,6 +405,18 @@
     "published_at": "2026-11-28T00:00:00+00:00",
     "collected_at": "2026-11-28T12:52:31.604342+00:00",
     "trend_score": 3.14,
+    "status": "pending"
+  },
+  {
+    "title": "England hold nerve to seal T20 series victory",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-29T12:48:26+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -585,6 +585,18 @@
     "published_at": "2026-11-26T13:23:05+00:00",
     "collected_at": "2026-11-26T13:38:45.881138+00:00",
     "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
+    "title": "Bristol Rovers sack Evans after latest home defeat",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
+    "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-29T12:03:04+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
@@ -768,27 +780,15 @@
     "status": "pending"
   },
   {
-    "title": "Bancroft leads WA's late charge in thrilling Tasmania draw",
-    "url": "https://www.cricinfo.com/ci/content/story/1564286.html?ex_cid=OTC-RSS",
-    "summary": "Chasing a fourth innings target of 142 runs off 13 overs, WA fell agonisingly short at 137 for 6 with Bancroft finishing 57 not out from 36 balls",
-    "category": "cricket",
+    "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o?at_medium=RSS&at_campaign=rss",
+    "summary": "Arsenal hope David Raya will be fit to face Manchester City as medical staff prepare to test his injured shoulder.",
+    "category": "football",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T12:32:26+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
-    "title": "Daniel Sams back at Somerset for 2027 Blast",
-    "url": "https://www.cricinfo.com/ci/content/story/1564308.html?ex_cid=OTC-RSS",
-    "summary": "Australia allrounder will return next season after successful first spell at Taunton",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T12:15:56+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 1.98,
+    "source": "BBC Sport",
+    "published_at": "2026-11-29T11:54:40+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -980,30 +980,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-11-26T15:48:18+00:00",
     "collected_at": "2026-11-26T17:00:27.918531+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "How to follow the Premier League on the BBC this weekend",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
-    "summary": "Our Ask Me Anything team explains how to follow matches from week 12 of the Premier League season on the BBC this weekend.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-26T12:06:15+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Sams to return to Somerset for 2027 T20 Blast",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6wy015z10wzo?at_medium=RSS&at_campaign=rss",
-    "summary": "Somerset agreed a deal to bring back Australia seamer Daniel Sams for the 2027 T20 Blast campaign.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-26T12:00:46+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
     "trend_score": 1.97,
     "status": "pending"
   },
@@ -1212,30 +1188,6 @@
     "status": "pending"
   },
   {
-    "title": "Fifa confirms internal data stolen in cyber attack",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crd61nvg4d84o?at_medium=RSS&at_campaign=rss",
-    "summary": "Fifa has confirmed it has been the victim of a cyber-attack which resulted in personal and business information being stolen.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-26T11:30:07+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Women's county ins and outs 2026-27",
-    "url": "https://www.cricinfo.com/county-cricket-2017/content/story/1562889.html?ex_cid=OTC-RSS",
-    "summary": "Keep up to date with all the player movements ahead of the 2027 women's Tier 1 county season",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T11:16:56+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
     "title": "Whose Man Utd days look numbered? Player ratings",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
     "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
@@ -1316,18 +1268,6 @@
     "source": "BBC Sport",
     "published_at": "2026-11-26T14:56:30+00:00",
     "collected_at": "2026-11-26T17:00:27.918531+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
-    "title": "Hampshire re-sign Amanda-Jade Wellington for 2027 season",
-    "url": "https://www.cricinfo.com/ci/content/story/1564307.html?ex_cid=OTC-RSS",
-    "summary": "Australia legspinner took 58 wickets across formats for south-coast club last summer",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T11:06:38+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
     "trend_score": 1.94,
     "status": "pending"
   },
@@ -1608,14 +1548,26 @@
     "status": "pending"
   },
   {
-    "title": "Injured Coetzee, Maphaka out of SA's white-ball series against Bangladesh",
-    "url": "https://www.cricinfo.com/ci/content/story/1564291.html?ex_cid=OTC-RSS",
-    "summary": "The uncapped van Vuuren has been called up to the ODI squad, while Eathan Bosch and uncapped Basson have come into the T20I squad",
+    "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-29T08:51:18+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
+    "trend_score": 1.89,
+    "status": "pending"
+  },
+  {
+    "title": "Humbling defeat will help England's continued progress",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
+    "summary": "In his latest BBC Sport column, World Cup winner Matt Dawson reflects on England's Nations Championship campaign, after they finished with a defeat by New Zealand.",
     "category": "cricket",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T09:09:41+00:00",
-    "collected_at": "2026-11-26T13:08:15.232259+00:00",
+    "source": "BBC Sport",
+    "published_at": "2026-11-29T08:46:35+00:00",
+    "collected_at": "2026-11-29T12:52:53.260768+00:00",
     "trend_score": 1.89,
     "status": "pending"
   },

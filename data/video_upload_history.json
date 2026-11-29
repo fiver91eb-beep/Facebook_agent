@@ -217,5 +217,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261128/sports-2026-11-28-b6d2b0f00875.mp4",
     "queued_at": "2026-11-28T08:47:04.554136+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
+    "title": "Work in progress but Liverpool find belief again with Iraola",
+    "category": "football",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b0bb1671a50ad405094c4d4",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261129/sports-2026-11-29-84d2c87dc7c2.mp4",
+    "queued_at": "2026-11-29T05:00:23.620304+00:00",
+    "status": "queued_in_buffer"
   }
 ]

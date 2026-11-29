@@ -804,18 +804,6 @@
     "status": "pending"
   },
   {
-    "title": "England return to the Gabbatoir with onus on Australia to bounceback",
-    "url": "https://www.cricinfo.com/ci/content/story/1564144.html?ex_cid=OTC-RSS",
-    "summary": "",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-26T04:22:17+00:00",
-    "collected_at": "2026-11-26T04:59:32.654640+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
     "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
     "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
     "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
@@ -1161,6 +1149,18 @@
     "published_at": "2026-11-26T06:18:30+00:00",
     "collected_at": "2026-11-26T07:41:31.747045+00:00",
     "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
+    "title": "Prasidh comes in as concussion sub for Akash Deep in Christchurch",
+    "url": "https://www.cricinfo.com/ci/content/story/1564588.html?ex_cid=OTC-RSS",
+    "summary": "Akash Deep was hit in the helmet twice in the same Kyle Jamieson over; Prasidh Krishna has now become India's first concussion substitute in Test cricket",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-11-29T03:11:26+00:00",
+    "collected_at": "2026-11-29T05:00:17.313970+00:00",
+    "trend_score": 1.95,
     "status": "pending"
   },
   {

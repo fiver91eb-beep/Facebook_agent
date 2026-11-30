@@ -432,18 +432,6 @@
     "status": "pending"
   },
   {
-    "title": "Nawaz's all-round show, Moqim's three-for lead Pakistan A to final",
-    "url": "https://www.cricinfo.com/ci/content/story/1564479.html?ex_cid=OTC-RSS",
-    "summary": "Shahadat's 103* pushed Bangladesh A to 232, before Pakistan A's middle order bailed them out from 21 for 2",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-27T18:18:26+00:00",
-    "collected_at": "2026-11-27T19:15:14.534270+00:00",
-    "trend_score": 3.47,
-    "status": "pending"
-  },
-  {
     "title": "Rahul, Padikkal lead India's fight to keep win alive",
     "url": "https://www.cricinfo.com/ci/content/story/1564722.html?ex_cid=OTC-RSS",
     "summary": "Going into the final day, New Zealand need nine wickets for a series win, India 303 runs in 90 overs",
@@ -588,6 +576,18 @@
     "status": "pending"
   },
   {
+    "title": "Listen: The Monday Night Club",
+    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+    "summary": "Mark Chapman and guests debate the weekend's football.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T21:00:00+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
     "title": "Taide's 53-ball 88 sets up comprehensive Vidarbha win over Kerala",
     "url": "https://www.cricinfo.com/ci/content/story/1564745.html?ex_cid=OTC-RSS",
     "summary": "Keralam's chase of Vidarbha's 179 never took off, with star batters Sanju Samson and Mohammed Azharuddeen failing and Salman Nizar's 48 their highest score",
@@ -609,6 +609,30 @@
     "published_at": "2026-11-29T12:48:26+00:00",
     "collected_at": "2026-11-29T12:52:53.260768+00:00",
     "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "Millwall release Baker-Boaitey after social media posts",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T19:00:59+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
+    "title": "VAR-style manager challenges set for EFL Trophy trial",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+    "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T18:59:27+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 1.99,
     "status": "pending"
   },
   {
@@ -912,6 +936,18 @@
     "status": "pending"
   },
   {
+    "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T18:28:53+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Ireland's Osborne a doubt for Six Nations start",
     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8083xypdr3o?at_medium=RSS&at_campaign=rss",
     "summary": "Leinster back Jamie Osborne is likely to be out of contention for the early stages of Ireland's Six Nations campaign after being ruled out for 12 weeks with a shoulder injury.",
@@ -1104,6 +1140,30 @@
     "status": "pending"
   },
   {
+    "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T18:08:40+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
+    "title": "How to follow Women's World Cup play-off qualifiers on BBC",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
+    "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-11-30T17:54:33+00:00",
+    "collected_at": "2026-11-30T19:24:46.788018+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
     "title": "Stuart Law resigns as Nepal men's head coach",
     "url": "https://www.cricinfo.com/ci/content/story/1564760.html?ex_cid=OTC-RSS",
     "summary": "His contract was due to expire in April 2027, with CAN putting his resignation down to \"unavoidable personal circumstances\"",
@@ -1220,18 +1280,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-11-28T05:59:56+00:00",
     "collected_at": "2026-11-28T07:32:59.468403+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Emery praises Garnacho attitude after Villa selection snub",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwp9d4eg4n2xo?at_medium=RSS&at_campaign=rss",
-    "summary": "Aston Villa boss Unai Emery praises Alejandro Garnacho's \"fantastic attitude\" but suggests other players rank ahead of him for selection.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-27T17:42:00+00:00",
-    "collected_at": "2026-11-27T19:15:14.534270+00:00",
     "trend_score": 1.96,
     "status": "pending"
   },

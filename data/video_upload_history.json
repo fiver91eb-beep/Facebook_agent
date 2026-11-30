@@ -247,5 +247,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261130/sports-2026-11-30-b94d93bdfa62.mp4",
     "queued_at": "2026-11-30T05:12:44.161842+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+    "title": "Everton hold Liverpool in entertaining Merseyside derby",
+    "category": "football",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b0ddfe06383fb5b1c045df0",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261201/sports-2026-12-01-aeb1934d7b42.mp4",
+    "queued_at": "2026-11-30T20:43:12.467884+00:00",
+    "status": "queued_in_buffer"
   }
 ]

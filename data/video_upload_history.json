@@ -267,5 +267,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261201/sports-2026-12-01-5ac0d892f48c.mp4",
     "queued_at": "2026-12-01T06:08:40.848501+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+    "title": "Point not good enough for Liverpool - Iraola",
+    "category": "football",
+    "trend_score": 6.45,
+    "buffer_post_id": "6b0ea2a0d5b3e86c0165285c",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261201/sports-2026-12-01-5302a5a2e03d.mp4",
+    "queued_at": "2026-12-01T10:34:08.416194+00:00",
+    "status": "queued_in_buffer"
   }
 ]

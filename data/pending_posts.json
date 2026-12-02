@@ -444,18 +444,6 @@
     "status": "pending"
   },
   {
-    "title": "Adelaide Strikers knocked out off last ball after Lee's 98",
-    "url": "https://www.cricinfo.com/ci/content/story/1564621.html?ex_cid=OTC-RSS",
-    "summary": "Brisbane Heat will play in the WBBL finals after last-placed Hobart Hurricanes chased down 217",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-29T09:24:14+00:00",
-    "collected_at": "2026-11-29T12:52:53.260768+00:00",
-    "trend_score": 3.4,
-    "status": "pending"
-  },
-  {
     "title": "Can Wales shock Grainger in World Cup play-off?",
     "url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
     "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
@@ -477,6 +465,18 @@
     "published_at": "2026-12-01T00:00:00+00:00",
     "collected_at": "2026-12-01T13:59:03.798361+00:00",
     "trend_score": 3.11,
+    "status": "pending"
+  },
+  {
+    "title": "Yoro red card unanimously backed by panel",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+    "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-02T10:20:49+00:00",
+    "collected_at": "2026-12-02T10:26:35.364731+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -1784,18 +1784,6 @@
     "source": "BBC Sport",
     "published_at": "2026-11-30T21:23:00+00:00",
     "collected_at": "2026-12-01T01:25:34.270856+00:00",
-    "trend_score": 1.89,
-    "status": "pending"
-  },
-  {
-    "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-29T08:51:18+00:00",
-    "collected_at": "2026-11-29T12:52:53.260768+00:00",
     "trend_score": 1.89,
     "status": "pending"
   },

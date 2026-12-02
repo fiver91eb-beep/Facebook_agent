@@ -277,5 +277,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261201/sports-2026-12-01-5302a5a2e03d.mp4",
     "queued_at": "2026-12-01T10:34:08.416194+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
+    "title": "Norway comeback sinks Wales in World Cup play-off",
+    "category": "cricket",
+    "trend_score": 7.99,
+    "buffer_post_id": "6b0fb41d667b9591ec15e469",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261202/sports-2026-12-02-e9adbe88a8f2.mp4",
+    "queued_at": "2026-12-02T06:01:01.594680+00:00",
+    "status": "queued_in_buffer"
   }
 ]

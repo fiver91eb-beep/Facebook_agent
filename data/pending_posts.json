@@ -156,30 +156,6 @@
     "status": "pending"
   },
   {
-    "title": "What Farke is doing right at Leeds United",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-11-29T00:02:04+00:00",
-    "collected_at": "2026-11-29T00:54:14.924782+00:00",
-    "trend_score": 4.98,
-    "status": "pending"
-  },
-  {
-    "title": "How 'clever' Damsgaard picked apart Man Utd",
-    "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-11-29T00:02:01+00:00",
-    "collected_at": "2026-11-29T00:54:14.924782+00:00",
-    "trend_score": 4.98,
-    "status": "pending"
-  },
-  {
     "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
     "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
     "summary": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incident that was checked by VAR.",
@@ -216,18 +192,6 @@
     "status": "pending"
   },
   {
-    "title": "Sydney Sixers to host WBBL final after thrilling derby victory",
-    "url": "https://www.cricinfo.com/ci/content/story/1564577.html?ex_cid=OTC-RSS",
-    "summary": "Sydney Thunder fell narrowly short in the chase despite fine hitting from Laura Harris and Tahlia Wilson",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-11-28T23:33:58+00:00",
-    "collected_at": "2026-11-29T00:54:14.924782+00:00",
-    "trend_score": 4.96,
-    "status": "pending"
-  },
-  {
     "title": "Entire world needs VAR explanation - Maresca",
     "url": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
     "summary": "Manchester City manager Enzo Maresca says the \"entire world\" needs an explanation about the descisions made during his side's 2-2 draw with Arsenal.",
@@ -261,6 +225,30 @@
     "published_at": "2026-11-29T16:54:41+00:00",
     "collected_at": "2026-11-29T19:13:33.722306+00:00",
     "trend_score": 4.94,
+    "status": "pending"
+  },
+  {
+    "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-01T23:08:31+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 4.93,
+    "status": "pending"
+  },
+  {
+    "title": "Thomas-Asante double earns Coventry win over Ipswich",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Brandon Thomas-Asante's double secures a vital win for Coventry City over Ipswich Town in the Premier League. The Sky Blues move up to 14th place and six points clear of the relegation zone after the 2-0 victory.",
+    "category": "cricket",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-01T22:54:12+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 4.92,
     "status": "pending"
   },
   {
@@ -372,6 +360,18 @@
     "status": "pending"
   },
   {
+    "title": "Young guns inspiring Brisbane Heat's unlikely WBBL resurgence",
+    "url": "https://www.cricinfo.com/ci/content/story/1565312.html?ex_cid=OTC-RSS",
+    "summary": "Lucy Hamilton bowled a perfect super over after 16-year legspinner Ayaka Kato-Stafford had taken four wickets",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-01T23:50:44+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 3.45,
+    "status": "pending"
+  },
+  {
     "title": "Duan Jansen bags four to restrict Bangladesh to 245",
     "url": "https://www.cricinfo.com/ci/content/story/1565267.html?ex_cid=OTC-RSS",
     "summary": "Hridoy hit a half-century but on one of the slowest pitches seen in South Africa in recent memory, Bangladesh failed to bat out the fifty overs",
@@ -408,15 +408,15 @@
     "status": "pending"
   },
   {
-    "title": "Botham breaks world Test match tackle record",
-    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwj3ky8e8yygo?at_medium=RSS&at_campaign=rss",
-    "summary": "The record caps a remarkable month for the Wales flanker after beating New Zealand and becoming a father.",
+    "title": "Bullish Wilkinson says Wales can still reach World Cup despite first-leg defeat",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
+    "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
     "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-11-28T22:03:16+00:00",
-    "collected_at": "2026-11-29T00:54:14.924782+00:00",
-    "trend_score": 3.42,
+    "published_at": "2026-12-01T22:35:45+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 3.41,
     "status": "pending"
   },
   {
@@ -1068,6 +1068,18 @@
     "status": "pending"
   },
   {
+    "title": "Lyon named in New South Wales squad after Test omission",
+    "url": "https://www.cricinfo.com/ci/content/story/1565313.html?ex_cid=OTC-RSS",
+    "summary": "The offspinner will face a Western Australia side featuring Cameron Bancroft",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-02T00:26:44+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
     "title": "Man Utd director of football Wilcox leaves club",
     "url": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
     "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
@@ -1272,6 +1284,18 @@
     "status": "pending"
   },
   {
+    "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+    "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-02T00:07:32+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
     "title": "Football Daily",
     "url": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
     "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
@@ -1428,6 +1452,18 @@
     "status": "pending"
   },
   {
+    "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+    "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-01T23:44:40+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 1.94,
+    "status": "pending"
+  },
+  {
     "title": "Former Man Utd coach Binnion named Blackpool boss",
     "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
     "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
@@ -1560,15 +1596,27 @@
     "status": "pending"
   },
   {
-    "title": "La Liga condemns racist abuse of Williams brothers",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
-    "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
+    "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+    "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-11-28T22:30:30+00:00",
-    "collected_at": "2026-11-29T00:54:14.924782+00:00",
-    "trend_score": 1.93,
+    "published_at": "2026-12-01T22:51:38+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 1.92,
+    "status": "pending"
+  },
+  {
+    "title": "What did we learn from NI's friendlies against Greece?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq1k9p4j13pzo?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Sport NI explores some of the main talking points following Northern Ireland's double-header against Greece.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-01T22:47:03+00:00",
+    "collected_at": "2026-12-02T01:47:28.124437+00:00",
+    "trend_score": 1.92,
     "status": "pending"
   },
   {
@@ -1761,30 +1809,6 @@
     "published_at": "2026-11-30T01:06:00+00:00",
     "collected_at": "2026-11-30T07:55:09.308626+00:00",
     "trend_score": 1.81,
-    "status": "pending"
-  },
-  {
-    "title": "Adelaide Strikers v Hobart Hurricanes - WBBL scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242454?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard from the Women's Big Bash League match between Adelaide Strikers and Hobart Hurricanes at Adelaide's Karen Rolton Oval.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-29T00:00:00+00:00",
-    "collected_at": "2026-11-29T07:33:06.488362+00:00",
-    "trend_score": 1.79,
-    "status": "pending"
-  },
-  {
-    "title": "Redmayne stars as Heat beat Scorchers - WBBL scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242453?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard from the Women's Big Bash League match between Brisbane Heat and Perth Scorchers at Adelaide's Karen Rolton Oval.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-11-29T00:00:00+00:00",
-    "collected_at": "2026-11-29T07:33:06.488362+00:00",
-    "trend_score": 1.79,
     "status": "pending"
   },
   {

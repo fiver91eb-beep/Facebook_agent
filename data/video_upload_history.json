@@ -307,5 +307,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261203/sports-2026-12-03-f28f069ab3f9.mp4",
     "queued_at": "2026-12-03T06:13:00.362237+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
+    "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+    "category": "football",
+    "trend_score": 4.95,
+    "buffer_post_id": "6b1146cf82c28bcb3ae85344",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261203/sports-2026-12-03-30c72f07892c.mp4",
+    "queued_at": "2026-12-03T10:39:11.935802+00:00",
+    "status": "queued_in_buffer"
   }
 ]

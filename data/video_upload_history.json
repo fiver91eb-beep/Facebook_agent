@@ -297,5 +297,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261202/sports-2026-12-02-5e0901efb960.mp4",
     "queued_at": "2026-12-02T10:26:40.281630+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
+    "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+    "category": "football",
+    "trend_score": 4.95,
+    "buffer_post_id": "6b11086c29c7a3183cd61868",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261203/sports-2026-12-03-f28f069ab3f9.mp4",
+    "queued_at": "2026-12-03T06:13:00.362237+00:00",
+    "status": "queued_in_buffer"
   }
 ]

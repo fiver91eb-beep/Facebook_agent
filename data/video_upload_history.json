@@ -327,5 +327,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261204/sports-2026-12-04-edb618c7a78f.mp4",
     "queued_at": "2026-12-04T05:06:36.692996+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+    "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+    "category": "football",
+    "trend_score": 4.94,
+    "buffer_post_id": "6b1281434176f049f2185e3b",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261204/sports-2026-12-04-f96d0d2ed9e9.mp4",
+    "queued_at": "2026-12-04T09:00:51.675748+00:00",
+    "status": "queued_in_buffer"
   }
 ]

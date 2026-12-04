@@ -317,5 +317,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261203/sports-2026-12-03-30c72f07892c.mp4",
     "queued_at": "2026-12-03T10:39:11.935802+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+    "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+    "category": "football",
+    "trend_score": 4.94,
+    "buffer_post_id": "6b124a5c7081b199b50586b5",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261204/sports-2026-12-04-edb618c7a78f.mp4",
+    "queued_at": "2026-12-04T05:06:36.692996+00:00",
+    "status": "queued_in_buffer"
   }
 ]

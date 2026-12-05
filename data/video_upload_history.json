@@ -337,5 +337,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261204/sports-2026-12-04-f96d0d2ed9e9.mp4",
     "queued_at": "2026-12-04T09:00:51.675748+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+    "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+    "category": "football",
+    "trend_score": 4.98,
+    "buffer_post_id": "6b139984440ea314296048a7",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261205/sports-2026-12-05-eb98c10ef4de.mp4",
+    "queued_at": "2026-12-05T04:56:36.779003+00:00",
+    "status": "queued_in_buffer"
   }
 ]

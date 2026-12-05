@@ -12,6 +12,18 @@
     "status": "pending"
   },
   {
+    "title": "Chelsea's 'most complete' performance of season - Alonso",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+    "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T15:12:29+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 4.96,
+    "status": "pending"
+  },
+  {
     "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
     "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
     "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
@@ -21,6 +33,18 @@
     "published_at": "2026-12-04T23:36:57+00:00",
     "collected_at": "2026-12-05T01:08:37.421985+00:00",
     "trend_score": 4.96,
+    "status": "pending"
+  },
+  {
+    "title": "First-half display not at expected 'standards' - Iraola",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+    "summary": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T15:04:48+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 4.95,
     "status": "pending"
   },
   {
@@ -300,18 +324,6 @@
     "status": "pending"
   },
   {
-    "title": "Women's Champions Trophy 2027: Hosts India to begin campaign against England on February 14",
-    "url": "https://www.cricinfo.com/ci/content/story/1565486.html?ex_cid=OTC-RSS",
-    "summary": "The league stage will conclude on February 26, with the top two teams advancing to the final, scheduled for February 28 at the Brabourne Stadium",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-02T13:53:43+00:00",
-    "collected_at": "2026-12-02T14:02:39.393783+00:00",
-    "trend_score": 3.5,
-    "status": "pending"
-  },
-  {
     "title": "Gardner brilliance ends Sixers' title drought in dramatic final",
     "url": "https://www.cricinfo.com/ci/content/story/1565754.html?ex_cid=OTC-RSS",
     "summary": "Gardner starred with bat and ball as Sixers overcame a mighty Scorchers scare to get over the line by one wicket and one ball to spare",
@@ -432,18 +444,6 @@
     "status": "pending"
   },
   {
-    "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
-    "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T15:54:46+00:00",
-    "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 3.45,
-    "status": "pending"
-  },
-  {
     "title": "Bielle-Biarrey to miss Six Nations after leg break",
     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3174zeprqr4o?at_medium=RSS&at_campaign=rss",
     "summary": "France's superstar wing Louis Bielle-Biarrey sustained the leg injury in the Nations Championship final win over South Africa.",
@@ -477,6 +477,30 @@
     "published_at": "2026-12-04T21:13:27+00:00",
     "collected_at": "2026-12-05T01:08:37.421985+00:00",
     "trend_score": 3.39,
+    "status": "pending"
+  },
+  {
+    "title": "Bolton beat Blackburn to end winless home run",
+    "url": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+    "summary": "Bolton end a five-game winless home run as a strong first-half performance helps them to a well-earned Championship victory over Blackburn.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T16:41:18+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+    "summary": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T16:36:06+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -668,30 +692,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-02T17:33:12+00:00",
     "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Rew & Tribe 'will be better' for difficult debuts - McCullum",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Coach Brendon McCullum insists Thomas Rew and Asa Tribe will be \"better for the experience\" after their difficult debuts against Australia.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T14:06:10+00:00",
-    "collected_at": "2026-12-02T14:33:11.070270+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "McCullum targets long-term success after faltering finish to triumphant tour",
-    "url": "https://www.cricinfo.com/ci/content/story/1565483.html?ex_cid=OTC-RSS",
-    "summary": "Coach proud of team's growth despite struggles endured by new boys in Canberra contest",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-02T13:43:44+00:00",
-    "collected_at": "2026-12-02T14:02:39.393783+00:00",
     "trend_score": 1.99,
     "status": "pending"
   },
@@ -909,6 +909,18 @@
     "published_at": "2026-12-03T08:19:01+00:00",
     "collected_at": "2026-12-03T08:55:09.202903+00:00",
     "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "Former Swansea boss Sheehan close to Lincoln job",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo?at_medium=RSS&at_campaign=rss",
+    "summary": "Former Swansea City manager Alan Sheehan is close to being named as Lincoln City's new head coach.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T15:49:22+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1164,30 +1176,6 @@
     "status": "pending"
   },
   {
-    "title": "Bellingham appeal against diving dismissal rejected",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Real Madrid midfielder Jude Bellingham has an appeal against his dismissal in his side's 2-1 defeat by Alaves rejected by the Spanish Football Association.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T16:19:21+00:00",
-    "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Parker unsure how long Bowen might be sidelined",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckpqr4pp8dwro?at_medium=RSS&at_campaign=rss",
-    "summary": "West Ham head coach Scott Parker unsure how long Jarrod Bowen will be out but says it will be at least a few weeks.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T16:17:21+00:00",
-    "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
     "title": "PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar",
     "url": "https://www.cricinfo.com/ci/content/story/1565743.html?ex_cid=OTC-RSS",
     "summary": "Both players were bought in the 2025 mega auction when they were uncapped at the international level",
@@ -1401,6 +1389,18 @@
     "published_at": "2026-12-02T18:25:58+00:00",
     "collected_at": "2026-12-02T20:15:49.491887+00:00",
     "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
+    "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
+    "summary": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T14:34:01+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {
@@ -1644,15 +1644,15 @@
     "status": "pending"
   },
   {
-    "title": "Anuerin Donald confirmed as PSL direct signing ahead of auction",
-    "url": "https://www.cricinfo.com/ci/content/story/1565490.html?ex_cid=OTC-RSS",
-    "summary": "England batter strikes arrangement with PCB after opting not to enter running for IPL deal",
-    "category": "cricket",
+    "title": "All done deals from September-December 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvgyxyxplkvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+    "category": "football",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-02T15:10:28+00:00",
-    "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 1.93,
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T13:44:24+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 1.92,
     "status": "pending"
   },
   {
@@ -1824,18 +1824,6 @@
     "status": "pending"
   },
   {
-    "title": "How many points do you need to stay in the Premier League?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjrj2p1zg3eo?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport's Ask Me Anything team looks into the number of points needed to avoid relegation from the Premier League",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T14:40:59+00:00",
-    "collected_at": "2026-12-02T17:49:45.244188+00:00",
-    "trend_score": 1.91,
-    "status": "pending"
-  },
-  {
     "title": "Labuschagne left fuming by dismissal as lean run continues",
     "url": "https://www.cricinfo.com/ci/content/story/1565608.html?ex_cid=OTC-RSS",
     "summary": "Offspinner Todd Murphy claimed the key wicket during a miserly spell while Mitchell Perry was warned after a send-off",
@@ -1968,6 +1956,18 @@
     "status": "pending"
   },
   {
+    "title": "Jersey suffer big UAE loss in opening qualifier",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo?at_medium=RSS&at_campaign=rss",
+    "summary": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T08:08:56+00:00",
+    "collected_at": "2026-12-05T16:45:18.040988+00:00",
+    "trend_score": 1.76,
+    "status": "pending"
+  },
+  {
     "title": "South Africa v Bangladesh - second ODI scorecard",
     "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
     "summary": "Latest scorecard from the second one-day international between South Africa and Bangladesh in Gqeberha.",
@@ -1977,18 +1977,6 @@
     "published_at": "2026-12-04T00:00:00+00:00",
     "collected_at": "2026-12-04T13:12:14.675487+00:00",
     "trend_score": 1.63,
-    "status": "pending"
-  },
-  {
-    "title": "Scotland confirm Docherty leg break in Sweden defeat",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crp3e9p03vllo?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland confirm that Rangers left-back Nicola Docherty broke her leg during Tuesday's World Cup play-off first-leg defeat by Sweden.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T16:39:55+00:00",
-    "collected_at": "2026-12-03T08:55:09.202903+00:00",
-    "trend_score": 1.55,
     "status": "pending"
   }
 ]

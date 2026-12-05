@@ -480,18 +480,6 @@
     "status": "pending"
   },
   {
-    "title": "Test Match Special Podcast",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pr1bwj?at_medium=RSS&at_campaign=rss",
-    "summary": "Reaction from Tom Banton & Brendon McCullum as England lose final T20 in Canberra.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T13:08:00+00:00",
-    "collected_at": "2026-12-02T20:15:49.491887+00:00",
-    "trend_score": 3.3,
-    "status": "pending"
-  },
-  {
     "title": "Murphy stars as Victoria surge to innings victory",
     "url": "https://www.cricinfo.com/ci/content/story/1565704.html?ex_cid=OTC-RSS",
     "summary": "Marnus Labuschagne fell cheaply as Queensland crashed to defeat inside three days at the MCG",
@@ -537,6 +525,18 @@
     "published_at": "2026-12-03T14:27:23+00:00",
     "collected_at": "2026-12-03T14:38:02.921662+00:00",
     "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "Man Utd fans try to stop team leaving training ground",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T12:54:09+00:00",
+    "collected_at": "2026-12-05T13:25:24.411951+00:00",
+    "trend_score": 1.99,
     "status": "pending"
   },
   {
@@ -1737,6 +1737,18 @@
     "published_at": "2026-12-02T23:05:43+00:00",
     "collected_at": "2026-12-03T02:06:00.316760+00:00",
     "trend_score": 1.92,
+    "status": "pending"
+  },
+  {
+    "title": "Football Daily",
+    "url": "https://www.bbc.co.uk/sounds/play/p0prl521?at_medium=RSS&at_campaign=rss",
+    "summary": "The Manchester United manager tells us about his first few weeks in the job",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T10:04:00+00:00",
+    "collected_at": "2026-12-05T13:25:24.411951+00:00",
+    "trend_score": 1.91,
     "status": "pending"
   },
   {

@@ -312,6 +312,18 @@
     "status": "pending"
   },
   {
+    "title": "Toone's England comeback a show of character",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T08:00:37+00:00",
+    "collected_at": "2026-12-05T08:46:23.960757+00:00",
+    "trend_score": 3.48,
+    "status": "pending"
+  },
+  {
     "title": "Wales ready to deliver in World Cup play-off",
     "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
     "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
@@ -320,18 +332,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-04T16:19:28+00:00",
     "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
-    "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o?at_medium=RSS&at_campaign=rss",
-    "summary": "Republic of Ireland midfielder Denise O'Sullivan reflects on equalling Emma Byrne's record of 134 caps against Poland in the first leg of the Women's World Cup play-off.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-02T08:07:20+00:00",
-    "collected_at": "2026-12-02T08:47:12.257106+00:00",
     "trend_score": 3.48,
     "status": "pending"
   },
@@ -552,6 +552,30 @@
     "status": "pending"
   },
   {
+    "title": "Bancroft in Test contention despite Cummins issues",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+    "summary": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T08:29:27+00:00",
+    "collected_at": "2026-12-05T08:46:23.960757+00:00",
+    "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
+    "title": "Weatherald makes it four tons in six innings ahead of Test decision",
+    "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
+    "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-05T08:24:00+00:00",
+    "collected_at": "2026-12-05T08:46:23.960757+00:00",
+    "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
     "title": "Man-management is harder without full control of your club - Pulis",
     "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
     "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
@@ -680,18 +704,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-02T13:43:44+00:00",
     "collected_at": "2026-12-02T14:02:39.393783+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Australia bat, bring in Owen; Rew and Tribe debut for England",
-    "url": "https://www.cricinfo.com/ci/content/story/1565426.html?ex_cid=OTC-RSS",
-    "summary": "Mitchell Owen to open with Jake Fraser-McGurk left out at Manuka Oval",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-02T08:15:46+00:00",
-    "collected_at": "2026-12-02T08:47:12.257106+00:00",
     "trend_score": 1.99,
     "status": "pending"
   },
@@ -909,6 +921,30 @@
     "published_at": "2026-12-03T08:19:01+00:00",
     "collected_at": "2026-12-03T08:55:09.202903+00:00",
     "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
+    "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
+    "summary": "The WA lower order earned them a handy lean and they took four wickets before the close",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-05T07:47:10+00:00",
+    "collected_at": "2026-12-05T08:46:23.960757+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
+    "title": "Who am I? Guess WSL star No 14",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Work out the identity of today's player in as few attempts as possible.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-05T07:31:09+00:00",
+    "collected_at": "2026-12-05T08:46:23.960757+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {

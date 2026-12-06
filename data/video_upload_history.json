@@ -367,5 +367,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261206/sports-2026-12-06-f23f736f3350.mp4",
     "queued_at": "2026-12-06T04:58:35.666208+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/snooker/videos/cqkgm2krp403o?at_medium=RSS&at_campaign=rss",
+    "title": "Trump through to UK Championships final for third time in a row",
+    "category": "cricket",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b1520be1835e1e9e92fd6ec",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261206/sports-2026-12-06-fc110bcbb75c.mp4",
+    "queued_at": "2026-12-06T08:45:50.496692+00:00",
+    "status": "queued_in_buffer"
   }
 ]

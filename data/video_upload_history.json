@@ -357,5 +357,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261205/sports-2026-12-05-1c3d73433616.mp4",
     "queued_at": "2026-12-05T08:46:28.961606+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
+    "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+    "category": "football",
+    "trend_score": 6.49,
+    "buffer_post_id": "6b14eb7b917a597feb8bf980",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261206/sports-2026-12-06-f23f736f3350.mp4",
+    "queued_at": "2026-12-06T04:58:35.666208+00:00",
+    "status": "queued_in_buffer"
   }
 ]

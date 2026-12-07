@@ -732,18 +732,6 @@
     "status": "pending"
   },
   {
-    "title": "Wales ready to deliver in World Cup play-off",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-    "summary": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T16:19:28+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
     "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
     "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
     "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
@@ -789,6 +777,18 @@
     "published_at": "2026-12-07T10:46:53+00:00",
     "collected_at": "2026-12-07T13:06:22.471525+00:00",
     "trend_score": 3.44,
+    "status": "pending"
+  },
+  {
+    "title": "England to host Nations League finals if Three Lions beat Norway",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
+    "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-07T14:26:13+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 3.43,
     "status": "pending"
   },
   {
@@ -932,18 +932,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-05T07:22:49+00:00",
     "collected_at": "2026-12-05T07:32:37.480056+00:00",
-    "trend_score": 2.0,
-    "status": "pending"
-  },
-  {
-    "title": "Aliss Al Islam suspended for illegal bowling action",
-    "url": "https://www.cricinfo.com/ci/content/story/1565678.html?ex_cid=OTC-RSS",
-    "summary": "Known more as a mystery spinner, Aliss has been reported for suspect action twice before this",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T16:52:50+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
     "trend_score": 2.0,
     "status": "pending"
   },
@@ -1104,30 +1092,6 @@
     "status": "pending"
   },
   {
-    "title": "Pretorius, Stubbs tons propel South Africa to 357 from 57 for 4",
-    "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
-    "summary": "The pair shared a 237-run fifth-wicket stand to help South Africa post the highest score at St George's Park",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T16:29:54+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "No Italian scorer in Serie A - a quirk or a warning?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-    "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T16:26:00+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
     "title": "Who are the nine Man City officials in 'sham' funding 'circle of trust'?",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
     "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
@@ -1284,15 +1248,27 @@
     "status": "pending"
   },
   {
-    "title": "Women's Test between South Africa and India in Gqeberha to have DRS",
-    "url": "https://www.cricinfo.com/ci/content/story/1565654.html?ex_cid=OTC-RSS",
-    "summary": "This is the first time a women's Test in South Africa will have DRS",
+    "title": "Wales memories led Coleman to shock Lithuania role",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
+    "summary": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-07T16:02:00+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
+    "title": "Naim ton, Jaker fifty drag Bangladesh to 271",
+    "url": "https://www.cricinfo.com/ci/content/story/1565979.html?ex_cid=OTC-RSS",
+    "summary": "Stubbs and Maharaj took three wickets each for South Africa",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T16:05:25+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.98,
+    "published_at": "2026-12-07T15:46:43+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1440,18 +1416,6 @@
     "status": "pending"
   },
   {
-    "title": "'No plans' to loan out teenager Dowman - Arteta",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-    "summary": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T16:00:12+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
     "title": "Bangladesh opt to bat and hand Ripon Mondol debut",
     "url": "https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS",
     "summary": "The visitors made four changes, also bringing in Mohammad Naim, Jaker Ali and Taskin Ahmed",
@@ -1548,51 +1512,27 @@
     "status": "pending"
   },
   {
-    "title": "Trott to take over as Bangladesh coach after South Africa tour",
-    "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
-    "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T15:39:13+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
-    "summary": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.",
+    "title": "Tiverton Town seek funding as fears for future grow",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwp9dvmny2v2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Two-time FA Vase winners Tiverton Town could go out of business unless they can raise £40,000 to keep going until the end of the season.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-04T15:37:59+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.96,
+    "published_at": "2026-12-07T15:15:18+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.95,
     "status": "pending"
   },
   {
-    "title": "How Brighton-style data helped Swans hire new boss",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
+    "title": "Maresca 'did not speak' about charges when joining Man City",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-04T15:26:14+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "NI 'heading in the right direction' - McGinn",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c8r4gd76qe3wo?at_medium=RSS&at_campaign=rss",
-    "summary": "The memories of Euro 2016 will be difficult for Northern Ireland to top, but Niall McGinn believes there could be plenty more special moments coming up.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T15:25:24+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.96,
+    "published_at": "2026-12-07T15:07:05+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.95,
     "status": "pending"
   },
   {
@@ -1656,54 +1596,6 @@
     "status": "pending"
   },
   {
-    "title": "Essex paceman Porter agrees contract extension",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T15:17:59+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Leicester 'still need healing' after struggles - Martin",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5g8z0yy9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Leicester City manager Russell Martin says the one-time Premier League title winners are \"still healing\" in League One after back-to-back relegations.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T15:16:36+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United manager Mauricio Pochettino has told captain Bruno Fernandes he needs to improve his manners when speaking to match officials.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T15:14:51+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-04T14:58:17+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
     "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
     "url": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
     "summary": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
@@ -1760,30 +1652,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-04T17:10:22+00:00",
     "collected_at": "2026-12-04T19:26:22.801380+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
-    "title": "ECB to block NOCs for inaugural Afghanistan Premier League",
-    "url": "https://www.cricinfo.com/ci/content/story/1565645.html?ex_cid=OTC-RSS",
-    "summary": "Decision to withhold NOCs for eight English players comes after independent legal advice",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T14:52:37+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
-    "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
-    "url": "https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS",
-    "summary": "KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-04T14:44:46+00:00",
-    "collected_at": "2026-12-04T16:56:36.971925+00:00",
     "trend_score": 1.94,
     "status": "pending"
   },
@@ -1857,6 +1725,18 @@
     "published_at": "2026-12-05T10:17:27+00:00",
     "collected_at": "2026-12-05T12:54:09.809378+00:00",
     "trend_score": 1.93,
+    "status": "pending"
+  },
+  {
+    "title": "Shanto back in Bangladesh squad for SA T20Is",
+    "url": "https://www.cricinfo.com/ci/content/story/1565972.html?ex_cid=OTC-RSS",
+    "summary": "The selectors also brought Khaled Ahmed into the T20I side in place of Shoriful Islam",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-07T14:09:45+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.92,
     "status": "pending"
   },
   {
@@ -2136,6 +2016,18 @@
     "status": "pending"
   },
   {
+    "title": "Trott to take over as Bangladesh coach after South Africa tour",
+    "url": "https://www.cricinfo.com/ci/content/story/1565649.html?ex_cid=OTC-RSS",
+    "summary": "Phil Simmons will part ways with Bangladesh amicably in a shortened stint",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-07T10:05:43+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.81,
+    "status": "pending"
+  },
+  {
     "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
     "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o?at_medium=RSS&at_campaign=rss",
     "summary": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
@@ -2181,6 +2073,18 @@
     "published_at": "2026-12-07T00:00:00+00:00",
     "collected_at": "2026-12-07T13:06:22.471525+00:00",
     "trend_score": 1.64,
+    "status": "pending"
+  },
+  {
+    "title": "Pretorius, Stubbs blow Bangladesh away in windy Gqeberha",
+    "url": "https://www.cricinfo.com/ci/content/story/1565674.html?ex_cid=OTC-RSS",
+    "summary": "Najmul Hossain Shanto's century in the chase went in vain as South Africa took a 2-0 lead",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-04T20:04:10+00:00",
+    "collected_at": "2026-12-07T17:00:05.255732+00:00",
+    "trend_score": 1.59,
     "status": "pending"
   }
 ]

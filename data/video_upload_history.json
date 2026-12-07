@@ -377,5 +377,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261206/sports-2026-12-06-fc110bcbb75c.mp4",
     "queued_at": "2026-12-06T08:45:50.496692+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o?at_medium=RSS&at_campaign=rss",
+    "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+    "category": "football",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b1640bb78e96a263b91cacd",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261207/sports-2026-12-07-0deafe444c1e.mp4",
+    "queued_at": "2026-12-07T05:14:36.108172+00:00",
+    "status": "queued_in_buffer"
   }
 ]

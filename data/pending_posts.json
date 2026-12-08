@@ -60,18 +60,6 @@
     "status": "pending"
   },
   {
-    "title": "Trump through to UK Championships final for third time in a row",
-    "url": "https://www.bbc.co.uk/sport/snooker/videos/cqkgm2krp403o?at_medium=RSS&at_campaign=rss",
-    "summary": "Judd Trump is through to the UK Championships final for the third time in a row after winning against China's Chang Bingyu by six frames to four.",
-    "category": "cricket",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:10:17+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
-    "trend_score": 6.48,
-    "status": "pending"
-  },
-  {
     "title": "The best goals from round two of the FA Cup",
     "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
     "summary": "Watch the best goals from round two of the FA Cup.",
@@ -168,18 +156,6 @@
     "status": "pending"
   },
   {
-    "title": "Rotherham's first-half blitz secures win over Bristol Rovers",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rx3e4kkno?at_medium=RSS&at_campaign=rss",
-    "summary": "Rotherham score three first-half goals to beat fellow League Two side Bristol Rovers 3-0 in the second round of the FA Cup.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:21:31+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
-    "trend_score": 4.99,
-    "status": "pending"
-  },
-  {
     "title": "Were Sunderland 'lucky' with penalty decisions?",
     "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
     "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
@@ -224,18 +200,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-06T18:26:09+00:00",
     "collected_at": "2026-12-06T19:13:24.053545+00:00",
-    "trend_score": 4.98,
-    "status": "pending"
-  },
-  {
-    "title": "Leicester put five past non-league Dover to reach third round",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-    "summary": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:10:12+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
     "trend_score": 4.98,
     "status": "pending"
   },
@@ -296,30 +260,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-05T23:54:53+00:00",
     "collected_at": "2026-12-06T00:55:58.434515+00:00",
-    "trend_score": 4.97,
-    "status": "pending"
-  },
-  {
-    "title": "Scotland's World Cup dream ends despite win in Sweden",
-    "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv71r22v9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland deliver a superb performance to beat Sweden in Stockholm, but lose the Women's World Cup play-off 2-1 on aggregate to miss out on a first major tournament since 2019.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T19:50:46+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
-    "trend_score": 4.97,
-    "status": "pending"
-  },
-  {
-    "title": "Pochettino credits players after 'tough' day",
-    "url": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T19:40:41+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
     "trend_score": 4.97,
     "status": "pending"
   },
@@ -780,6 +720,18 @@
     "status": "pending"
   },
   {
+    "title": "Carse in contention for Test return in South Africa",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+    "summary": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-08T20:23:12+00:00",
+    "collected_at": "2026-12-08T20:50:42.180797+00:00",
+    "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
     "title": "Football's hidden climate costs - could clubs go out of business?",
     "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
     "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
@@ -932,18 +884,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-06T07:09:48+00:00",
     "collected_at": "2026-12-06T07:31:15.675201+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-    "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:32:02+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
     "trend_score": 1.99,
     "status": "pending"
   },
@@ -1328,18 +1268,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-05T23:50:16+00:00",
     "collected_at": "2026-12-06T00:55:58.434515+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Wiegman building England 2.0 as World Cup beckons",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-    "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T19:31:15+00:00",
-    "collected_at": "2026-12-05T20:45:49.730152+00:00",
     "trend_score": 1.97,
     "status": "pending"
   },
@@ -1980,18 +1908,6 @@
     "status": "pending"
   },
   {
-    "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-    "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:45:30+00:00",
-    "collected_at": "2026-12-06T00:55:58.434515+00:00",
-    "trend_score": 1.88,
-    "status": "pending"
-  },
-  {
     "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
     "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
     "summary": "The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.",
@@ -2085,18 +2001,6 @@
     "published_at": "2026-12-06T18:06:02+00:00",
     "collected_at": "2026-12-07T00:57:21.638717+00:00",
     "trend_score": 1.81,
-    "status": "pending"
-  },
-  {
-    "title": "Norway mauling shows Wales' dream is long way off",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crly5gjyd8w0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Rhian Wilkinson says Wales have to accept they are not yet at the level of Women's World Cup teams after their bid for Brazil 2027 ends in humiliating defeat in Norway.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T20:27:38+00:00",
-    "collected_at": "2026-12-06T07:31:15.675201+00:00",
-    "trend_score": 1.69,
     "status": "pending"
   },
   {

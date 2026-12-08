@@ -407,5 +407,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261208/sports-2026-12-08-9b41150d56d0.mp4",
     "queued_at": "2026-12-08T05:00:45.833301+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+    "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+    "category": "football",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b17c6e56e225e329e0c742a",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261208/sports-2026-12-08-b839fd0e9c03.mp4",
+    "queued_at": "2026-12-08T08:59:17.702433+00:00",
+    "status": "queued_in_buffer"
   }
 ]

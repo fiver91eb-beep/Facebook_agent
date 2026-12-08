@@ -684,18 +684,6 @@
     "status": "pending"
   },
   {
-    "title": "Toone's England comeback a show of character",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T08:00:37+00:00",
-    "collected_at": "2026-12-05T08:46:23.960757+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
     "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
     "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
     "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
@@ -900,6 +888,18 @@
     "status": "pending"
   },
   {
+    "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-08T08:46:12+00:00",
+    "collected_at": "2026-12-08T08:59:11.523791+00:00",
+    "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
     "title": "Cummins yet to reply to Khawaja but 'glad' Bancroft told his story",
     "url": "https://www.cricinfo.com/ci/content/story/1566030.html?ex_cid=OTC-RSS",
     "summary": "The Australia captain said there was 'a lot to overcome' to mend the relationship with Usman Khawaja",
@@ -1056,27 +1056,27 @@
     "status": "pending"
   },
   {
-    "title": "Bancroft in Test contention despite Cummins issues",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-    "category": "cricket",
+    "title": "Speed merchant Mbaye only getting started at Villa",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
+    "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
+    "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-05T08:29:27+00:00",
-    "collected_at": "2026-12-05T08:46:23.960757+00:00",
-    "trend_score": 1.99,
+    "published_at": "2026-12-08T08:22:28+00:00",
+    "collected_at": "2026-12-08T08:59:11.523791+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
-    "title": "Weatherald makes it four tons in six innings ahead of Test decision",
-    "url": "https://www.cricinfo.com/ci/content/story/1565705.html?ex_cid=OTC-RSS",
-    "summary": "The left hander dominated the third day in Adelaide with 148 as South Australia pushed for victory",
-    "category": "cricket",
+    "title": "Arsenal midfielder Rice commits to new long-term contract",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+    "summary": "Arsenal midfielder Declan Rice signs a new contract which is understood to commit him to the club until the summer of 2031.",
+    "category": "football",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-05T08:24:00+00:00",
-    "collected_at": "2026-12-05T08:46:23.960757+00:00",
-    "trend_score": 1.99,
+    "source": "BBC Sport",
+    "published_at": "2026-12-08T08:11:06+00:00",
+    "collected_at": "2026-12-08T08:59:11.523791+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
@@ -1209,6 +1209,18 @@
     "published_at": "2026-12-06T06:57:35+00:00",
     "collected_at": "2026-12-06T07:31:15.675201+00:00",
     "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "Rocchiccioli to debut in Perth; Boland picked over Hazlewood",
+    "url": "https://www.cricinfo.com/ci/content/story/1566025.html?ex_cid=OTC-RSS",
+    "summary": "Jack Clayton will bat at No. 3 in his first Test with Steven Smith remaining at No. 4 against NZ",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-08T07:58:56+00:00",
+    "collected_at": "2026-12-08T08:59:11.523791+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1376,18 +1388,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-05T11:41:23+00:00",
     "collected_at": "2026-12-05T12:54:09.809378+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Lyon takes five in push for India but Elliott stars to put WA in control",
-    "url": "https://www.cricinfo.com/ci/content/story/1565703.html?ex_cid=OTC-RSS",
-    "summary": "The WA lower order earned them a handy lean and they took four wickets before the close",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-05T07:47:10+00:00",
-    "collected_at": "2026-12-05T08:46:23.960757+00:00",
     "trend_score": 1.97,
     "status": "pending"
   },
@@ -2085,18 +2085,6 @@
     "published_at": "2026-12-06T18:06:02+00:00",
     "collected_at": "2026-12-07T00:57:21.638717+00:00",
     "trend_score": 1.81,
-    "status": "pending"
-  },
-  {
-    "title": "Jersey suffer big UAE loss in opening qualifier",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo?at_medium=RSS&at_campaign=rss",
-    "summary": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-05T08:08:56+00:00",
-    "collected_at": "2026-12-05T16:45:18.040988+00:00",
-    "trend_score": 1.76,
     "status": "pending"
   },
   {

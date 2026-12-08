@@ -397,5 +397,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261208/sports-2026-12-08-7c32bd107fe6.mp4",
     "queued_at": "2026-12-07T20:53:22.073077+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+    "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+    "category": "football",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b178efdfefd84487b440a4f",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261208/sports-2026-12-08-9b41150d56d0.mp4",
+    "queued_at": "2026-12-08T05:00:45.833301+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -427,5 +427,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261209/sports-2026-12-09-05d59e07c9a7.mp4",
     "queued_at": "2026-12-09T05:25:01.544200+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo?at_medium=RSS&at_campaign=rss",
+    "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
+    "category": "football",
+    "trend_score": 6.47,
+    "buffer_post_id": "6b19244f5f26c0863ee2cfb9",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261209/sports-2026-12-09-7b721927e571.mp4",
+    "queued_at": "2026-12-09T09:50:08.087498+00:00",
+    "status": "queued_in_buffer"
   }
 ]

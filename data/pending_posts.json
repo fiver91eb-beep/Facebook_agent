@@ -276,6 +276,18 @@
     "status": "pending"
   },
   {
+    "title": "Stokes: Entering IPL auction was last-minute call",
+    "url": "https://www.cricinfo.com/ci/content/story/1566244.html?ex_cid=OTC-RSS",
+    "summary": "\"I left it as late as possible to make sure that I wanted to do it, and then it got down to the last couple of hours, and I was like, 'Yeah, I'm in'\"",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-09T12:44:53+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 3.48,
+    "status": "pending"
+  },
+  {
     "title": "Safvan, Salam power Baroda to third Syed Mushtaq Ali Trophy title",
     "url": "https://www.cricinfo.com/ci/content/story/1565893.html?ex_cid=OTC-RSS",
     "summary": "Andhra, who were playing their first domestic final in any tournament, were bowled out for 150 after being asked to bat first",
@@ -285,6 +297,18 @@
     "published_at": "2026-12-06T15:57:02+00:00",
     "collected_at": "2026-12-06T16:42:30.367003+00:00",
     "trend_score": 3.48,
+    "status": "pending"
+  },
+  {
+    "title": "Derbyshire bring in Connor Esterhuizen for 2027 season",
+    "url": "https://www.cricinfo.com/ci/content/story/1566232.html?ex_cid=OTC-RSS",
+    "summary": "South Africa wicketkeeper-batter will be available across formats",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-09T12:23:16+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 3.47,
     "status": "pending"
   },
   {
@@ -360,6 +384,18 @@
     "status": "pending"
   },
   {
+    "title": "Derbyshire sign South Africa batsman Esterhuizen",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
+    "summary": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-09T10:54:57+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 3.43,
+    "status": "pending"
+  },
+  {
     "title": "England to host Nations League finals if Three Lions beat Norway",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
     "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
@@ -381,6 +417,18 @@
     "published_at": "2026-12-07T05:28:22+00:00",
     "collected_at": "2026-12-07T07:55:29.197586+00:00",
     "trend_score": 3.43,
+    "status": "pending"
+  },
+  {
+    "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+    "summary": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-09T10:38:24+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 3.42,
     "status": "pending"
   },
   {
@@ -429,6 +477,30 @@
     "published_at": "2026-12-06T21:05:30+00:00",
     "collected_at": "2026-12-07T00:57:21.638717+00:00",
     "trend_score": 3.39,
+    "status": "pending"
+  },
+  {
+    "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+    "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-09T13:17:52+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "'It has been an up-and-down 24 months' - Fraser McGurk rides the rollercoaster",
+    "url": "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS",
+    "summary": "Australia opener Fraser-McGurk eyes a return to the runs in the BBL, which begins in Chennai on December 12",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-09T13:17:26+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -636,18 +708,6 @@
     "status": "pending"
   },
   {
-    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-06T12:58:27+00:00",
-    "collected_at": "2026-12-06T13:18:48.105056+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
     "title": "Clayton calm on debut after New Zealand claim two early wickets",
     "url": "https://www.cricinfo.com/ci/content/story/1566163.html?ex_cid=OTC-RSS",
     "summary": "Matt Henry and Nathan Smith claimed early wickets but Australia regrouped during the second half of the first morning in Perth",
@@ -792,15 +852,15 @@
     "status": "pending"
   },
   {
-    "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
-    "category": "football",
+    "title": "'It personifies what we're about' - Ravindra hails 'the Kiwi way'",
+    "url": "https://www.cricinfo.com/ci/content/story/1566239.html?ex_cid=OTC-RSS",
+    "summary": "Ravindra was \"super pleased\" with New Zealand's fightback on the opening day on a surface that looked \"decent to bat on\"",
+    "category": "cricket",
     "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-06T11:59:19+00:00",
-    "collected_at": "2026-12-06T12:52:19.726619+00:00",
-    "trend_score": 1.98,
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-09T12:28:02+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1176,15 +1236,15 @@
     "status": "pending"
   },
   {
-    "title": "What does missing World Cup mean for women's football in Scotland?",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+    "title": "Cummins booed to the crease, but runs bring cheers",
+    "url": "https://www.cricinfo.com/ci/content/story/1566224.html?ex_cid=OTC-RSS",
+    "summary": "There was a mixed reaction for the Australia captain in Perth, but after some jeers the crowd appeared pleased by his boundaries",
     "category": "cricket",
     "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-06T11:31:32+00:00",
-    "collected_at": "2026-12-06T12:52:19.726619+00:00",
-    "trend_score": 1.96,
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-09T11:35:46+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.95,
     "status": "pending"
   },
   {
@@ -1257,6 +1317,30 @@
     "published_at": "2026-12-07T11:09:03+00:00",
     "collected_at": "2026-12-07T13:06:22.471525+00:00",
     "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
+    "title": "Wycombe condemn 'misogynistic abuse' of referee",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-09T11:22:34+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.94,
+    "status": "pending"
+  },
+  {
+    "title": "Clement's absence 'a cloud' over Norwich - McLean",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-09T11:06:36+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {
@@ -1464,27 +1548,15 @@
     "status": "pending"
   },
   {
-    "title": "Ireland's Dunne makes history with Formula 2 title",
-    "url": "https://www.bbc.co.uk/sport/formula1/articles/c3rrgxykexv7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Alex Dunne makes history as he becomes the first Irish driver to win the Formula 2 title with a podium in the feature race in Abu Dhabi.",
-    "category": "cricket",
+    "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-06T10:31:55+00:00",
-    "collected_at": "2026-12-06T12:52:19.726619+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
-    "title": "Tongue ruled out of South Africa series with long-term toe injury",
-    "url": "https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS",
-    "summary": "Jack Leach called into Lions squad in potential change of heart from selectors ahead of three-Test series",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-06T10:27:16+00:00",
-    "collected_at": "2026-12-06T12:52:19.726619+00:00",
-    "trend_score": 1.93,
+    "published_at": "2026-12-09T10:22:54+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.92,
     "status": "pending"
   },
   {
@@ -1524,15 +1596,15 @@
     "status": "pending"
   },
   {
-    "title": "Tongue ruled out of South Africa tour",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
-    "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+    "title": "Jersey suffer Uganda loss in World Cup qualifier",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+    "summary": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
     "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-06T10:00:36+00:00",
-    "collected_at": "2026-12-06T12:52:19.726619+00:00",
-    "trend_score": 1.92,
+    "published_at": "2026-12-09T10:16:24+00:00",
+    "collected_at": "2026-12-09T13:25:07.350654+00:00",
+    "trend_score": 1.91,
     "status": "pending"
   },
   {

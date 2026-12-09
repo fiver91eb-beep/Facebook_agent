@@ -417,5 +417,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261208/sports-2026-12-08-b839fd0e9c03.mp4",
     "queued_at": "2026-12-08T08:59:17.702433+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+    "title": "The best goals from round two of the FA Cup",
+    "category": "football",
+    "trend_score": 6.47,
+    "buffer_post_id": "6b18e62dee4647a4ea5ef938",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261209/sports-2026-12-09-05d59e07c9a7.mp4",
+    "queued_at": "2026-12-09T05:25:01.544200+00:00",
+    "status": "queued_in_buffer"
   }
 ]

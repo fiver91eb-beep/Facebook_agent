@@ -447,5 +447,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261210/sports-2026-12-10-24a4b57a1f31.mp4",
     "queued_at": "2026-12-10T05:38:35.082715+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+    "title": "Liverpool stunned as Porto fight back to win at Anfield",
+    "category": "football",
+    "trend_score": 6.42,
+    "buffer_post_id": "6b1a77cd65cd15da03567b42",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261210/sports-2026-12-10-2321b2f0c7bd.mp4",
+    "queued_at": "2026-12-10T09:58:38.069618+00:00",
+    "status": "queued_in_buffer"
   }
 ]

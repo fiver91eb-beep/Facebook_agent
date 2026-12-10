@@ -437,5 +437,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261209/sports-2026-12-09-7b721927e571.mp4",
     "queued_at": "2026-12-09T09:50:08.087498+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/videos/cr93071yw87jo?at_medium=RSS&at_campaign=rss",
+    "title": "Championship leaders Partick held - Scottish league highlights",
+    "category": "football",
+    "trend_score": 6.46,
+    "buffer_post_id": "6b1a3adb263843d08b422e94",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261210/sports-2026-12-10-24a4b57a1f31.mp4",
+    "queued_at": "2026-12-10T05:38:35.082715+00:00",
+    "status": "queued_in_buffer"
   }
 ]

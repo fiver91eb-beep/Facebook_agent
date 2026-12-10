@@ -468,18 +468,6 @@
     "status": "pending"
   },
   {
-    "title": "Monday Night Club: Weekend review, FA Cup draw & Hibs-Rangers",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-    "summary": "Alistair Bruce-Ball and guests debate the weekend's football.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-07T21:00:00+00:00",
-    "collected_at": "2026-12-07T19:43:08.699027+00:00",
-    "trend_score": 2.0,
-    "status": "pending"
-  },
-  {
     "title": "VAR-style manager challenges trial confirmed for EFL Trophy",
     "url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
     "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
@@ -840,6 +828,18 @@
     "status": "pending"
   },
   {
+    "title": "Hermann, Brevis gun down Bangladesh after Tanzid hundred",
+    "url": "https://www.cricinfo.com/ci/content/story/1566502.html?ex_cid=OTC-RSS",
+    "summary": "South Africa maintain dominance by cruising to seven-wicket win in Kimberley",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-10T20:04:38+00:00",
+    "collected_at": "2026-12-10T21:07:07.070913+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Simon Harmer: Fleming will make England a harder team to beat",
     "url": "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
     "summary": "South Africa spinner expects England to value their wickets more highly than under Brendon McCullum",
@@ -1028,18 +1028,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-08T06:35:17+00:00",
     "collected_at": "2026-12-08T07:40:02.096231+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Birmingham keeper Beadle to serve extra suspension",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn847kv49o?at_medium=RSS&at_campaign=rss",
-    "summary": "Birmingham City goalkeeper James Beadle is to serve an extra game's ban for dissent after his red card against Bolton.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-07T19:57:34+00:00",
-    "collected_at": "2026-12-07T20:53:14.672520+00:00",
     "trend_score": 1.97,
     "status": "pending"
   },
@@ -1884,15 +1872,15 @@
     "status": "pending"
   },
   {
-    "title": "Two Major League Baseball pitchers convicted in six-figure gambling scheme",
-    "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss",
-    "summary": "The Cleveland Guardians players had been accused of rigging bets placed on individual pitches.",
-    "category": "cricket",
+    "title": "Football Daily",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m0035lx5?at_medium=RSS&at_campaign=rss",
+    "summary": "Rick & Lloyd are joined by ex-Villa captain Stiliyan Petrov to react to Emery’s new deal.",
+    "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-07T20:18:42+00:00",
-    "collected_at": "2026-12-08T01:00:38.964661+00:00",
-    "trend_score": 1.87,
+    "published_at": "2026-12-10T16:00:00+00:00",
+    "collected_at": "2026-12-10T21:07:07.070913+00:00",
+    "trend_score": 1.86,
     "status": "pending"
   },
   {

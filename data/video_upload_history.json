@@ -457,5 +457,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261210/sports-2026-12-10-2321b2f0c7bd.mp4",
     "queued_at": "2026-12-10T09:58:38.069618+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+    "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+    "category": "cricket",
+    "trend_score": 6.41,
+    "buffer_post_id": "6b1b8adf661563a3c286b2cc",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261211/sports-2026-12-11-799a4053b6c8.mp4",
+    "queued_at": "2026-12-11T05:32:15.537266+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -660,6 +660,18 @@
     "status": "pending"
   },
   {
+    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+    "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-11T19:10:01+00:00",
+    "collected_at": "2026-12-11T19:44:46.381710+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
     "title": "Surrey 'too big a pull' for Hollioake accepts Fulton",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o?at_medium=RSS&at_campaign=rss",
     "summary": "Kent Director of Cricket David Fulton says club ready to 'ramp up' search for new head coach after 'disappointing' departure of Adam Hollioake to Surrey.",
@@ -752,18 +764,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-09T04:40:43+00:00",
     "collected_at": "2026-12-09T05:24:55.349178+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
-    "title": "Keane in talks over New York City FC head coach job",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-08T18:38:32+00:00",
-    "collected_at": "2026-12-08T19:21:29.378562+00:00",
     "trend_score": 1.98,
     "status": "pending"
   },
@@ -956,30 +956,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-08T23:56:00+00:00",
     "collected_at": "2026-12-09T01:10:56.343659+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Carse, Crocombe head Lions pace pack pushing for Test spots",
-    "url": "https://www.cricinfo.com/ci/content/story/1566112.html?ex_cid=OTC-RSS",
-    "summary": "Stephen Fleming urges Test candidates to \"put their hand up\" at start of South Africa tour",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-08T18:20:34+00:00",
-    "collected_at": "2026-12-08T19:21:29.378562+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Ben Stokes signs 'flexible' contract with Durham for 2027 season",
-    "url": "https://www.cricinfo.com/ci/content/story/1566103.html?ex_cid=OTC-RSS",
-    "summary": "One-year deal allows Stokes to \"tailor his availability\" around expected franchise commitments",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-08T18:20:20+00:00",
-    "collected_at": "2026-12-08T19:21:29.378562+00:00",
     "trend_score": 1.97,
     "status": "pending"
   },
@@ -1341,6 +1317,42 @@
     "published_at": "2026-12-09T06:26:43+00:00",
     "collected_at": "2026-12-09T08:09:43.640850+00:00",
     "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
+    "title": "England drawn with Colombia for 2027 Women's World Cup",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-11T17:44:45+00:00",
+    "collected_at": "2026-12-11T19:44:46.381710+00:00",
+    "trend_score": 1.94,
+    "status": "pending"
+  },
+  {
+    "title": "Clubs reminded kicking spare balls will be punished",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+    "summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-11T17:42:04+00:00",
+    "collected_at": "2026-12-11T19:44:46.381710+00:00",
+    "trend_score": 1.94,
+    "status": "pending"
+  },
+  {
+    "title": "Duckett relishing 'fresh start' post Bazball",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+    "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-11T17:38:04+00:00",
+    "collected_at": "2026-12-11T19:44:46.381710+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {

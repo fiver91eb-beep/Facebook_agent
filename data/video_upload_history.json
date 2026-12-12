@@ -477,5 +477,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261211/sports-2026-12-11-62ac12e5b9f3.mp4",
     "queued_at": "2026-12-11T09:44:53.059133+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+    "title": "Villa fall short of impressive win as PSG snatch late draw",
+    "category": "football",
+    "trend_score": 6.4,
+    "buffer_post_id": "6b1cd8b2669944ad5fb601a9",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261212/sports-2026-12-12-f150281499fd.mp4",
+    "queued_at": "2026-12-12T05:16:34.193258+00:00",
+    "status": "queued_in_buffer"
   }
 ]

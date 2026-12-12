@@ -487,5 +487,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261212/sports-2026-12-12-f150281499fd.mp4",
     "queued_at": "2026-12-12T05:16:34.193258+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS",
+    "title": "Blundell century lifts New Zealand to lead of 101",
+    "category": "cricket",
+    "trend_score": 4.98,
+    "buffer_post_id": "6b1d1121eb81417f37fd3a6c",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261212/sports-2026-12-12-498a4faa36e8.mp4",
+    "queued_at": "2026-12-12T09:17:21.244684+00:00",
+    "status": "queued_in_buffer"
   }
 ]

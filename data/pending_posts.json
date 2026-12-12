@@ -708,6 +708,18 @@
     "status": "pending"
   },
   {
+    "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-12T08:31:45+00:00",
+    "collected_at": "2026-12-12T09:17:15.844468+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
     "title": "Ngidi ruled out of first Test against England with illness",
     "url": "https://www.cricinfo.com/ci/content/story/1566658.html?ex_cid=OTC-RSS",
     "summary": "Dane Paterson has been called up as cover",
@@ -996,6 +1008,18 @@
     "status": "pending"
   },
   {
+    "title": "Maresca faces Chelsea reunion after bitter separation",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-12T07:54:23+00:00",
+    "collected_at": "2026-12-12T09:17:15.844468+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
     "title": "Coventry to file report over Man Utd delay",
     "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
     "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
@@ -1172,30 +1196,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-09T15:57:53+00:00",
     "collected_at": "2026-12-09T17:23:31.043741+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "How Bellingham is building a brand beyond the game",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-    "summary": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become?",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-09T08:26:17+00:00",
-    "collected_at": "2026-12-09T09:50:03.141181+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "What xG tells us about how well Premier League teams are playing",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
-    "summary": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-09T08:24:05+00:00",
-    "collected_at": "2026-12-09T09:50:03.141181+00:00",
     "trend_score": 1.96,
     "status": "pending"
   },
@@ -1856,18 +1856,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-11T16:10:00+00:00",
     "collected_at": "2026-12-12T05:16:28.312694+00:00",
-    "trend_score": 1.64,
-    "status": "pending"
-  },
-  {
-    "title": "Test Match Special Podcast",
-    "url": "https://www.bbc.co.uk/sounds/play/p0ps8kd8?at_medium=RSS&at_campaign=rss",
-    "summary": "Glenn McGrath on Australia's bowling resources and we have reaction to play in Perth.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-09T08:09:00+00:00",
-    "collected_at": "2026-12-09T21:03:24.056508+00:00",
     "trend_score": 1.64,
     "status": "pending"
   },

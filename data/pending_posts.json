@@ -432,30 +432,6 @@
     "status": "pending"
   },
   {
-    "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-09T13:17:52+00:00",
-    "collected_at": "2026-12-09T13:25:07.350654+00:00",
-    "trend_score": 2.0,
-    "status": "pending"
-  },
-  {
-    "title": "'It has been an up-and-down 24 months' - Fraser McGurk rides the rollercoaster",
-    "url": "https://www.cricinfo.com/ci/content/story/1566242.html?ex_cid=OTC-RSS",
-    "summary": "Australia opener Fraser-McGurk eyes a return to the runs in the BBL, which begins in Chennai on December 12",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-09T13:17:26+00:00",
-    "collected_at": "2026-12-09T13:25:07.350654+00:00",
-    "trend_score": 2.0,
-    "status": "pending"
-  },
-  {
     "title": "Shreyas Iyer dropped for first Sri Lanka ODI; Ishan Kishan to bat at No. 4",
     "url": "https://www.cricinfo.com/ci/content/story/1566683.html?ex_cid=OTC-RSS",
     "summary": "On the eve of the series opener, Shubman Gill said Ishan Kishan is being brought into the XI because of his 'purple patch' and left-hand batting",
@@ -656,18 +632,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-09T16:55:02+00:00",
     "collected_at": "2026-12-09T17:23:31.043741+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Concern or defiance? Man City fans' verdict on the club they love",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-    "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-09T13:36:11+00:00",
-    "collected_at": "2026-12-09T14:00:13.468564+00:00",
     "trend_score": 1.99,
     "status": "pending"
   },
@@ -1785,6 +1749,18 @@
     "published_at": "2026-12-11T16:10:00+00:00",
     "collected_at": "2026-12-12T05:16:28.312694+00:00",
     "trend_score": 1.64,
+    "status": "pending"
+  },
+  {
+    "title": "Scorchers beat Renegades in Big Bash opener in Chennai - scorecard",
+    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216?at_medium=RSS&at_campaign=rss",
+    "summary": "Latest scorecard as Melbourne Renegades face Perth Scorchers in the Big Bash League.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-12T00:00:00+00:00",
+    "collected_at": "2026-12-12T13:40:29.828088+00:00",
+    "trend_score": 1.62,
     "status": "pending"
   },
   {

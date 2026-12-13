@@ -84,6 +84,30 @@
     "status": "pending"
   },
   {
+    "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T18:04:34+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 4.96,
+    "status": "pending"
+  },
+  {
+    "title": "Palace hold defending champions Man City in entertaining draw",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester City's winless run in the Women's Super League extends to three games as a resilient Crystal Palace hold the defending champions in an entertaining draw.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T18:03:08+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 4.96,
+    "status": "pending"
+  },
+  {
     "title": "Should Liverpool be concerned about a lack of goals at home?",
     "url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
     "summary": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
@@ -369,6 +393,18 @@
     "published_at": "2026-12-12T21:04:19+00:00",
     "collected_at": "2026-12-13T01:30:09.501879+00:00",
     "trend_score": 3.38,
+    "status": "pending"
+  },
+  {
+    "title": "Kane wins BBC Sports Personality of the Year 2026",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+    "summary": "Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T19:24:20+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -708,6 +744,54 @@
     "status": "pending"
   },
   {
+    "title": "Chawinga voted BBC Women's Footballer of the Year",
+    "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T18:35:22+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
+    "title": "'Special moment' - Lincoln and Norwich unite for Clement",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no?at_medium=RSS&at_campaign=rss",
+    "summary": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T18:33:39+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
+    "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+    "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-13T18:24:49+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
+    "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
+    "url": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
+    "summary": "Sri Lanka pulled India back in the latter-half of the first innings before putting on a masterclass in the chase",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-13T18:19:08+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Gago scores twice as West Ham beat Aston Villa",
     "url": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
     "summary": "West Ham beat Aston Villa 2-1 in the Women's Super League, courtesy of two goals from Kelly Gago.",
@@ -912,15 +996,27 @@
     "status": "pending"
   },
   {
-    "title": "Simon Harmer: Fleming will make England a harder team to beat",
-    "url": "https://www.cricinfo.com/ci/content/story/1566431.html?ex_cid=OTC-RSS",
-    "summary": "South Africa spinner expects England to value their wickets more highly than under Brendon McCullum",
+    "title": "PSL-IPL tussle over players heats up",
+    "url": "https://www.cricinfo.com/ci/content/story/1566873.html?ex_cid=OTC-RSS",
+    "summary": "Several deals are being feverishly worked on behind the scenes, as the proxy tussle between the two leagues intensifies",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-10T18:44:59+00:00",
-    "collected_at": "2026-12-10T19:47:35.213955+00:00",
-    "trend_score": 1.97,
+    "published_at": "2026-12-13T18:02:24+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
+    "title": "Gill: Not being able to build on a strong start a 'major dent'",
+    "url": "https://www.cricinfo.com/ci/content/story/1566893.html?ex_cid=OTC-RSS",
+    "summary": "Gill acknowledged the team had anticipated the dew factor while chasing, and thought India would score around 400",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-13T17:54:36+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.96,
     "status": "pending"
   },
   {
@@ -1080,15 +1176,15 @@
     "status": "pending"
   },
   {
-    "title": "Williams and O'Leary depart as Swansea name staff",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gny8nywdro?at_medium=RSS&at_campaign=rss",
-    "summary": "Freyr Alexandersson says Ashley Williams has opted to leave as part of a coaching reshuffle which sees three new faces arrive at Swansea City.",
-    "category": "football",
+    "title": "Tearful Mason claims World Cup bronze in front of 15,000 in Glasgow",
+    "url": "https://www.bbc.co.uk/sport/cycling/articles/c9p8302m3y27o?at_medium=RSS&at_campaign=rss",
+    "summary": "Cameron Mason becomes home hero at Cyclo-cross event in Glasgow with a bronze.",
+    "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-10T18:01:54+00:00",
-    "collected_at": "2026-12-10T19:47:35.213955+00:00",
-    "trend_score": 1.95,
+    "published_at": "2026-12-13T17:24:57+00:00",
+    "collected_at": "2026-12-13T19:30:56.676470+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {
@@ -1184,18 +1280,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-11T11:07:32+00:00",
     "collected_at": "2026-12-11T13:24:49.259387+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
-    "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-10T17:35:20+00:00",
-    "collected_at": "2026-12-10T19:47:35.213955+00:00",
     "trend_score": 1.94,
     "status": "pending"
   },

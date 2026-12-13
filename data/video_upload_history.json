@@ -497,5 +497,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261212/sports-2026-12-12-498a4faa36e8.mp4",
     "queued_at": "2026-12-12T09:17:21.244684+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+    "category": "cricket",
+    "trend_score": 6.38,
+    "buffer_post_id": "6b1e33c857640054285bb23d",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261213/sports-2026-12-13-47c24f29c1f8.mp4",
+    "queued_at": "2026-12-13T05:57:28.463348+00:00",
+    "status": "queued_in_buffer"
   }
 ]

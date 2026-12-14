@@ -517,5 +517,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261213/sports-2026-12-13-17b0fa7f3db8.mp4",
     "queued_at": "2026-12-13T09:41:56.530369+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqj9mx3vlld9o?at_medium=RSS&at_campaign=rss",
+    "title": "Bayern finally beaten in Bundesliga after shock loss at Hoffenheim",
+    "category": "football",
+    "trend_score": 6.44,
+    "buffer_post_id": "6b1f81db409ff95798b3adf2",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261214/sports-2026-12-14-438f1c7c66ec.mp4",
+    "queued_at": "2026-12-14T05:42:51.510472+00:00",
+    "status": "queued_in_buffer"
   }
 ]

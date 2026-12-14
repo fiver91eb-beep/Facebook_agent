@@ -408,18 +408,6 @@
     "status": "pending"
   },
   {
-    "title": "Rosenior, a Paris derby and the Ligue 1 title race",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:57:15+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 3.49,
-    "status": "pending"
-  },
-  {
     "title": "Carse recalled and in contention for first Test",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
     "summary": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
@@ -440,30 +428,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-13T19:57:05+00:00",
     "collected_at": "2026-12-13T20:50:49.836655+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
-    "title": "Taylor-Brown sixth in Qatar as she misses out on T100 title",
-    "url": "https://www.bbc.co.uk/sport/triathlon/articles/cv2d9ydr6y8jo?at_medium=RSS&at_campaign=rss",
-    "summary": "British triathlete Georgia Taylor-Brown drops from first to second in the final women's T100 standings after finishing sixth at the season-ending race in Qatar.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:30:21+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
-    "title": "Gay fifty eases finger fears after van Schalkwyk century",
-    "url": "https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS",
-    "summary": "Jorich van Schalkwyk makes century to give England bowlers a stiffer work-out",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-11T16:29:59+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
     "trend_score": 3.48,
     "status": "pending"
   },
@@ -504,18 +468,6 @@
     "status": "pending"
   },
   {
-    "title": "Swanepoel banned for six matches for leaving in the middle of a final",
-    "url": "https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS",
-    "summary": "The former Lions now Titans allrounder receives punishment for offence made in March",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-11T16:18:08+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 3.47,
-    "status": "pending"
-  },
-  {
     "title": "O'Rourke's five keeps New Zealand's victory hopes alive",
     "url": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
     "summary": "The fast bowler removed Josh Inglis and Cameron Green on the final morning with Australia left to cling on",
@@ -524,18 +476,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-13T04:37:02+00:00",
     "collected_at": "2026-12-13T05:57:19.942481+00:00",
-    "trend_score": 3.46,
-    "status": "pending"
-  },
-  {
-    "title": "Hibs & Rangers investigated over pyro incidents",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:02:01+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
     "trend_score": 3.46,
     "status": "pending"
   },
@@ -564,6 +504,18 @@
     "status": "pending"
   },
   {
+    "title": "Rangers and Hibs face sanctions over use of flares",
+    "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
+    "summary": "Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-14T15:02:39+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 3.43,
+    "status": "pending"
+  },
+  {
     "title": "Hosts Nepal beat Jersey by three wickets in World Cup qualifier",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
     "summary": "Jersey‘s hopes of reaching the final stage of qualifying for the 2027 Cricket World Cup suffer a blow after a three-wicket loss to hosts Nepal.",
@@ -572,18 +524,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-12T10:33:40+00:00",
     "collected_at": "2026-12-12T13:04:30.683274+00:00",
-    "trend_score": 3.43,
-    "status": "pending"
-  },
-  {
-    "title": "Hibs can 'write history' in final, says Reedijk",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
-    "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T14:58:46+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
     "trend_score": 3.43,
     "status": "pending"
   },
@@ -840,6 +780,18 @@
     "status": "pending"
   },
   {
+    "title": "Home-spun Lawrence faces test of his allround credentials",
+    "url": "https://www.cricinfo.com/ci/content/story/1567017.html?ex_cid=OTC-RSS",
+    "summary": "Prospect of all-pace attack at the Wanderers means spin burden will belong to an unproven option",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-14T16:46:31+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
     "title": "'A force of nature' - Rangers & Scotland winger Johnston dies",
     "url": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
     "summary": "Former Rangers, West Bromwich Albion and Scotland forward Willie Johnston has died aged 79.",
@@ -1017,6 +969,18 @@
     "published_at": "2026-12-11T19:10:01+00:00",
     "collected_at": "2026-12-11T19:44:46.381710+00:00",
     "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "Six-game ban is sad and weird - Springboks' Erasmus",
+    "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+    "summary": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-14T16:25:43+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1212,39 +1176,15 @@
     "status": "pending"
   },
   {
-    "title": "Man Utd in 'a race to believe' - Pochettino",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:19:28+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "South Africa fight back but India remain in control",
-    "url": "https://www.cricinfo.com/ci/content/story/1566612.html?ex_cid=OTC-RSS",
-    "summary": "Wolvaardt and Candler fifties give the hosts hope after Wyngaard's five-for",
+    "title": "Naqvi gets maiden ODI call-up for Zimbabwe's historic tour of India; Ngarava still unavailable",
+    "url": "https://www.cricinfo.com/ci/content/story/1567007.html?ex_cid=OTC-RSS",
+    "summary": "In Ngarava's absence, Raza will continue to lead the side",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-11T16:13:00+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Football Daily",
-    "url": "https://www.bbc.co.uk/sounds/play/m0035lts?at_medium=RSS&at_campaign=rss",
-    "summary": "John Murray, Ian Dennis and Ali Bruce-Ball chat commentator life and Premier League.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:10:00+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.97,
+    "published_at": "2026-12-14T16:00:00+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 1.96,
     "status": "pending"
   },
   {
@@ -1344,30 +1284,6 @@
     "status": "pending"
   },
   {
-    "title": "Coventry to file report over Man Utd delay",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-    "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T15:59:58+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Gray guards against 'knee-jerk' January decisions",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmkgd0glye7no?at_medium=RSS&at_campaign=rss",
-    "summary": "David Gray vows not to make any \"kneejerk\" signings in January as he looks to steer Kilmarnock away from relegation trouble.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T15:47:41+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
     "title": "Raza decides not to put his name in IPL auction despite BCCI's request",
     "url": "https://www.cricinfo.com/ci/content/story/1566961.html?ex_cid=OTC-RSS",
     "summary": "He will continue playing in the PSL for Lahore Qalandars, the franchise he has represented in the last four seasons",
@@ -1401,6 +1317,18 @@
     "published_at": "2026-12-12T06:11:05+00:00",
     "collected_at": "2026-12-12T07:56:17.049284+00:00",
     "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
+    "title": "Explainer: How PSL has found a way to poach players from IPL",
+    "url": "https://www.cricinfo.com/ci/content/story/1566972.html?ex_cid=OTC-RSS",
+    "summary": "Using direct signings and capitalising on a smaller window has given PSL an edge over the IPL",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-14T15:21:40+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {
@@ -1524,18 +1452,6 @@
     "status": "pending"
   },
   {
-    "title": "Nitish Kumar Reddy: I 'really want game time' during ODI series against Sri Lanka",
-    "url": "https://www.cricinfo.com/ci/content/story/1566593.html?ex_cid=OTC-RSS",
-    "summary": "Reddy is India's leading seam allrounder in ODIs but he did not feature in the recent series in New Zealand",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-11T15:03:44+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
     "title": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
     "url": "https://www.cricinfo.com/ci/content/story/1566827.html?ex_cid=OTC-RSS",
     "summary": "Pat Cummins is aware that Australia have a crowded schedule of Test cricket, but said \"the plan\" was to be ready for the IPL, where he represents Sunrisers Hyderabad",
@@ -1584,15 +1500,15 @@
     "status": "pending"
   },
   {
-    "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "category": "football",
+    "title": "Afghan players may be barred from English cricket",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+    "summary": "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.",
+    "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-11T14:42:38+00:00",
-    "collected_at": "2026-12-11T17:20:27.694314+00:00",
-    "trend_score": 1.93,
+    "published_at": "2026-12-14T14:28:57+00:00",
+    "collected_at": "2026-12-14T17:31:03.959400+00:00",
+    "trend_score": 1.92,
     "status": "pending"
   },
   {
@@ -1736,18 +1652,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-12T00:00:00+00:00",
     "collected_at": "2026-12-12T13:04:30.683274+00:00",
-    "trend_score": 1.64,
-    "status": "pending"
-  },
-  {
-    "title": "Football Daily",
-    "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-    "summary": "John Murray, Ian Dennis and Ali Bruce-Ball chat commentator life and Premier League.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-11T16:10:00+00:00",
-    "collected_at": "2026-12-12T05:16:28.312694+00:00",
     "trend_score": 1.64,
     "status": "pending"
   },

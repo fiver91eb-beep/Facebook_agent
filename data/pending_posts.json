@@ -156,18 +156,6 @@
     "status": "pending"
   },
   {
-    "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
-    "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-12T15:45:29+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 4.97,
-    "status": "pending"
-  },
-  {
     "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
     "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
     "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
@@ -200,18 +188,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-13T00:08:02+00:00",
     "collected_at": "2026-12-13T01:30:09.501879+00:00",
-    "trend_score": 4.96,
-    "status": "pending"
-  },
-  {
-    "title": "Chelsea's five-star statement win against London City",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do?at_medium=RSS&at_campaign=rss",
-    "summary": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-12T15:28:40+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
     "trend_score": 4.96,
     "status": "pending"
   },
@@ -396,18 +372,6 @@
     "status": "pending"
   },
   {
-    "title": "India, South Africa play out dramatic draw after thrilling last hour",
-    "url": "https://www.cricinfo.com/ci/content/story/1566746.html?ex_cid=OTC-RSS",
-    "summary": "India needed 112 with five wickets in hand at the start of the final hour after a sporting declaration by South Africa, but eventually, both teams squeaked through to a nail-biting draw",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T16:44:47+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 3.49,
-    "status": "pending"
-  },
-  {
     "title": "Carse recalled and in contention for first Test",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
     "summary": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
@@ -480,6 +444,18 @@
     "status": "pending"
   },
   {
+    "title": "Sialkot Blues beat Peshawar Blues in Quaid-e-Azam Trophy gold division final",
+    "url": "https://www.cricinfo.com/ci/content/story/1567118.html?ex_cid=OTC-RSS",
+    "summary": "Shoaib Akhtar jnr, playing at the Shoaib Akhtar stadium, took a fourth-innings five-wicket haul",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T15:22:59+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 3.45,
+    "status": "pending"
+  },
+  {
     "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
     "url": "https://www.cricinfo.com/ci/content/story/1567028.html?ex_cid=OTC-RSS",
     "summary": "It makes him one of the highest-paid players ever in the T20 franchise world",
@@ -513,6 +489,18 @@
     "published_at": "2026-12-14T06:40:43+00:00",
     "collected_at": "2026-12-14T08:47:47.152561+00:00",
     "trend_score": 3.44,
+    "status": "pending"
+  },
+  {
+    "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-15T14:48:37+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 3.43,
     "status": "pending"
   },
   {
@@ -561,6 +549,18 @@
     "published_at": "2026-12-12T21:04:19+00:00",
     "collected_at": "2026-12-13T01:30:09.501879+00:00",
     "trend_score": 3.38,
+    "status": "pending"
+  },
+  {
+    "title": "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist",
+    "url": "https://www.cricinfo.com/ci/content/story/1567137.html?ex_cid=OTC-RSS",
+    "summary": "The trio will be joined be Bangladesh batter Shamim Hossain in the IPL auction's accelerated round",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T17:16:21+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 2.0,
     "status": "pending"
   },
   {
@@ -657,6 +657,18 @@
     "published_at": "2026-12-13T19:24:20+00:00",
     "collected_at": "2026-12-13T19:30:56.676470+00:00",
     "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "Why Liverpool and Iraola must restore Anfield fear factor",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
+    "summary": "Liverpool have struggled at home this season but this week gives Andoni Iraola's side the chance to end the year at Anfield on a high.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-15T16:58:53+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.99,
     "status": "pending"
   },
   {
@@ -780,15 +792,27 @@
     "status": "pending"
   },
   {
-    "title": "Chelsea ensure London remains royal blue",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+    "title": "QPR boss wants VAR in Championship for specific scenarios",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo?at_medium=RSS&at_campaign=rss",
+    "summary": "QPR boss Julien Stephan says he would like video assistant referees used in Championship games for \"specific situations\".",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-12T16:36:17+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 1.99,
+    "published_at": "2026-12-15T16:34:30+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "Morkel: Want to give Gurnoor Brar 'the confidence that we back him' as ODI enforcer",
+    "url": "https://www.cricinfo.com/ci/content/story/1567122.html?ex_cid=OTC-RSS",
+    "summary": "India's bowling coach wants the out-of-favour Mohammed Siraj to \"keep himself ready\" for whenever he is back in the playing XI",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T16:29:01+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
@@ -1176,18 +1200,6 @@
     "status": "pending"
   },
   {
-    "title": "Taskin returns as Bangladesh bowl first against SA",
-    "url": "https://www.cricinfo.com/ci/content/story/1566735.html?ex_cid=OTC-RSS",
-    "summary": "SA are unchanged after winning the first T20I in Kimberley",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T15:58:08+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
     "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
     "url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
     "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
@@ -1416,6 +1428,18 @@
     "status": "pending"
   },
   {
+    "title": "Shukri Conrad pleased Marco Jansen chose country over club",
+    "url": "https://www.cricinfo.com/ci/content/story/1567116.html?ex_cid=OTC-RSS",
+    "summary": "The IPL auction takes place on the eve of the first Test between South Africa and England, and several players have skin in the game",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T15:04:28+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.94,
+    "status": "pending"
+  },
+  {
     "title": "Lancs appoint Balderson & Livingstone as captains",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo?at_medium=RSS&at_campaign=rss",
     "summary": "Lancashire appoint all-rounder George Balderson as their captain for the County Championship after James Anderson was released.",
@@ -1560,6 +1584,30 @@
     "status": "pending"
   },
   {
+    "title": "Who has played the most career Test matches?",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
+    "summary": "Joe Root will move up the list of all-time Test appearances when England face Pakistan at Edgbaston",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-15T14:46:33+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.93,
+    "status": "pending"
+  },
+  {
+    "title": "Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL",
+    "url": "https://www.cricinfo.com/ci/content/story/1567117.html?ex_cid=OTC-RSS",
+    "summary": "Cricinfo understands that the PSL offer to Pathirana is believed to be substantial but he decided to stay put in IPL auction pool",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T14:45:55+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.93,
+    "status": "pending"
+  },
+  {
     "title": "Warner opens up on sandpaper scandal toll and makes 'narratives' claim",
     "url": "https://www.cricinfo.com/ci/content/story/1567090.html?ex_cid=OTC-RSS",
     "summary": "Warner spoke for the first since being 'rested' from the his broadcast role in the wake of reemergence of the ball-tampering controversy",
@@ -1608,30 +1656,6 @@
     "status": "pending"
   },
   {
-    "title": "Turner special hands Scorchers comfortable win in BBL opener in Chennai",
-    "url": "https://www.cricinfo.com/ci/content/story/1566722.html?ex_cid=OTC-RSS",
-    "summary": "Turner struck an unbeaten 63 off 35 balls to shepherd Scorchers' tricky chase against Renegades in BBL's overseas debut",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T14:31:19+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
-    "title": "India and Sri Lanka meet after two years with eye on World Cup",
-    "url": "https://www.cricinfo.com/ci/content/story/1566719.html?ex_cid=OTC-RSS",
-    "summary": "SL have had an uptick in form with certain recent results, while India will have Jasprit Bumrah back",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T14:27:18+00:00",
-    "collected_at": "2026-12-12T17:00:25.331588+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
     "title": "European football agrees deal to protect player welfare",
     "url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
     "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
@@ -1665,6 +1689,30 @@
     "published_at": "2026-12-14T11:00:23+00:00",
     "collected_at": "2026-12-14T13:46:26.679345+00:00",
     "trend_score": 1.92,
+    "status": "pending"
+  },
+  {
+    "title": "Balderson takes over from Anderson as Lancashire's Championship captain",
+    "url": "https://www.cricinfo.com/ci/content/story/1567115.html?ex_cid=OTC-RSS",
+    "summary": "Livingstone returns to T20 Blast role as club looks to rebuild after grim 2026 season",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-15T14:05:54+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.91,
+    "status": "pending"
+  },
+  {
+    "title": "The clubs that have never been relegated from Premier League",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckgpxv2dw9qo?at_medium=RSS&at_campaign=rss",
+    "summary": "BBC Sport's Ask Me Anything team looks at which clubs have never been relegated from the Premier League.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-15T14:04:06+00:00",
+    "collected_at": "2026-12-15T17:18:39.449615+00:00",
+    "trend_score": 1.91,
     "status": "pending"
   },
   {

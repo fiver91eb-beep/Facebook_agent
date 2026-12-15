@@ -537,5 +537,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261215/sports-2026-12-15-0365c1f938d1.mp4",
     "queued_at": "2026-12-14T21:10:49.794316+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+    "title": "Kane wins inaugural Men's Footballer of the Year award",
+    "category": "football",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b20d18154d6a426ba9fe4d9",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261215/sports-2026-12-15-4913b688eb8b.mp4",
+    "queued_at": "2026-12-15T05:34:57.279983+00:00",
+    "status": "queued_in_buffer"
   }
 ]

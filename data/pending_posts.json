@@ -84,18 +84,6 @@
     "status": "pending"
   },
   {
-    "title": "Blundell century lifts New Zealand to lead of 101",
-    "url": "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS",
-    "summary": "Pat Cummins finally opened his wicket attack but Australia added to their list of dropped chances",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T04:38:04+00:00",
-    "collected_at": "2026-12-12T05:16:28.312694+00:00",
-    "trend_score": 4.98,
-    "status": "pending"
-  },
-  {
     "title": "Gago scores twice as West Ham win against Aston Villa",
     "url": "https://www.bbc.co.uk/sport/football/videos/ckz74zqeze8qo?at_medium=RSS&at_campaign=rss",
     "summary": "Kelly Gago scores in both halves for West Ham as they beat Aston Villa to move back into the top half of the Women's Super League standings.",
@@ -788,30 +776,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-12T07:33:23+00:00",
     "collected_at": "2026-12-12T07:56:17.049284+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Maddy Green, bowlers give New Zealand series win",
-    "url": "https://www.cricinfo.com/ci/content/story/1566647.html?ex_cid=OTC-RSS",
-    "summary": "Green smashed 54 not out off just 26 balls to give New Zealand a winning total",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T04:54:41+00:00",
-    "collected_at": "2026-12-12T05:16:28.312694+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Rocchiccioli sent for scans after suffering finger injury",
-    "url": "https://www.cricinfo.com/ci/content/story/1566646.html?ex_cid=OTC-RSS",
-    "summary": "Rocchiccioli injured his right index finger, on his bowling hand, when he dropped a catch on the fourth morning of the first Test in Perth",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-12T04:48:11+00:00",
-    "collected_at": "2026-12-12T05:16:28.312694+00:00",
     "trend_score": 1.99,
     "status": "pending"
   },
@@ -1665,6 +1629,18 @@
     "published_at": "2026-12-12T21:19:01+00:00",
     "collected_at": "2026-12-13T01:30:09.501879+00:00",
     "trend_score": 1.88,
+    "status": "pending"
+  },
+  {
+    "title": "O'Rourke gives New Zealand chance of victory after Blundell ton",
+    "url": "https://www.cricinfo.com/ci/content/story/1566636.html?ex_cid=OTC-RSS",
+    "summary": "Jack Clayton continued a remarkable debut but fell in the final session alongside Steven Smith to leave Australia under pressure",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-12T18:11:49+00:00",
+    "collected_at": "2026-12-15T05:34:51.419794+00:00",
+    "trend_score": 1.85,
     "status": "pending"
   },
   {

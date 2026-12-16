@@ -108,30 +108,6 @@
     "status": "pending"
   },
   {
-    "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
-    "url": "https://www.bbc.co.uk/sport/football/videos/ckd6180qp3lwo?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T18:04:34+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 4.96,
-    "status": "pending"
-  },
-  {
-    "title": "Palace hold defending champions Man City in entertaining draw",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cwnv4l3d146ro?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester City's winless run in the Women's Super League extends to three games as a resilient Crystal Palace hold the defending champions in an entertaining draw.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T18:03:08+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 4.96,
-    "status": "pending"
-  },
-  {
     "title": "'Positive and brave' - have Arsenal got their confidence back?",
     "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo?at_medium=RSS&at_campaign=rss",
     "summary": "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking them six points clear at the top of the Premier League.",
@@ -345,6 +321,18 @@
     "published_at": "2026-12-13T19:57:05+00:00",
     "collected_at": "2026-12-13T20:50:49.836655+00:00",
     "trend_score": 3.48,
+    "status": "pending"
+  },
+  {
+    "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+    "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-16T17:57:44+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 3.47,
     "status": "pending"
   },
   {
@@ -804,6 +792,42 @@
     "status": "pending"
   },
   {
+    "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+    "url": "https://www.cricinfo.com/ci/content/story/1567361.html?ex_cid=OTC-RSS",
+    "summary": "India scored only 125 runs in the last 16 overs but their 397 total eventually proved to be enough despite Wellalage's 94",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-16T18:15:23+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "India to tour Ireland for first time in 21 years",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
+    "summary": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-16T18:12:38+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
+    "title": "PCB denies Shadab NOC to play in BBL for Melbourne Stars",
+    "url": "https://www.cricinfo.com/ci/content/story/1567362.html?ex_cid=OTC-RSS",
+    "summary": "Shadab has exhausted the number of overseas leagues he is allowed to play as a T20 specialist",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-16T18:08:53+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 1.98,
+    "status": "pending"
+  },
+  {
     "title": "How Sonny Baker became the IPL's highest-paid Englishman",
     "url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
     "summary": "The fast bowler was hesitant to sign up for the auction because of concerns over his workload, but took the plunge and ended up signed for an eye-watering INR 24 crore",
@@ -1020,6 +1044,18 @@
     "status": "pending"
   },
   {
+    "title": "Watford owner Pozzo in talks to sell Championship club",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
+    "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-16T17:59:05+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Batter McKinney ruled out of England tour",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
     "summary": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
@@ -1200,51 +1236,15 @@
     "status": "pending"
   },
   {
-    "title": "Chawinga voted BBC Women's Footballer of the Year",
-    "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
-    "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T18:35:22+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "'Special moment' - Lincoln and Norwich unite for Clement",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmgqxd04ez1no?at_medium=RSS&at_campaign=rss",
-    "summary": "Norwich City interim boss Ryan Garry praises Lincoln City's \"outstanding\" treatment of the Canaries as they created a \"special moment\" to pay tribute to Philippe Clement.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T18:33:39+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Title feels like a formality for Arsenal side yet to hit top gear",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
-    "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T18:24:49+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Kusal, Rathnayake outdo Ro-Ko in high-scoring series opener",
-    "url": "https://www.cricinfo.com/ci/content/story/1566894.html?ex_cid=OTC-RSS",
-    "summary": "Sri Lanka pulled India back in the latter-half of the first innings before putting on a masterclass in the chase",
+    "title": "After slow revolution, England run the Bullring",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
+    "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
     "category": "cricket",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-13T18:19:08+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 1.97,
+    "source": "BBC Sport",
+    "published_at": "2026-12-16T17:30:54+00:00",
+    "collected_at": "2026-12-16T18:59:02.683440+00:00",
+    "trend_score": 1.96,
     "status": "pending"
   },
   {
@@ -1400,30 +1400,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-13T19:35:00+00:00",
     "collected_at": "2026-12-13T20:50:49.836655+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "PSL-IPL tussle over players heats up",
-    "url": "https://www.cricinfo.com/ci/content/story/1566873.html?ex_cid=OTC-RSS",
-    "summary": "Several deals are being feverishly worked on behind the scenes, as the proxy tussle between the two leagues intensifies",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-13T18:02:24+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Gill: Not being able to build on a strong start a 'major dent'",
-    "url": "https://www.cricinfo.com/ci/content/story/1566893.html?ex_cid=OTC-RSS",
-    "summary": "Gill acknowledged the team had anticipated the dew factor while chasing, and thought India would score around 400",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-13T17:54:36+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
     "trend_score": 1.96,
     "status": "pending"
   },
@@ -1676,18 +1652,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-13T23:19:04+00:00",
     "collected_at": "2026-12-14T01:23:31.762519+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
-    "title": "Tearful Mason claims World Cup bronze in front of 15,000 in Glasgow",
-    "url": "https://www.bbc.co.uk/sport/cycling/articles/c9p8302m3y27o?at_medium=RSS&at_campaign=rss",
-    "summary": "Cameron Mason becomes home hero at Cyclo-cross event in Glasgow with a bronze.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-13T17:24:57+00:00",
-    "collected_at": "2026-12-13T19:30:56.676470+00:00",
     "trend_score": 1.94,
     "status": "pending"
   },

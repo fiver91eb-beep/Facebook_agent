@@ -252,6 +252,18 @@
     "status": "pending"
   },
   {
+    "title": "IPL 2027 to be played from March 27 to May 30",
+    "url": "https://www.cricinfo.com/ci/content/story/1567174.html?ex_cid=OTC-RSS",
+    "summary": "The Border-Gavaskar Trophy will be over by March 3 and the WTC final will begin on June 9",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-16T04:22:39+00:00",
+    "collected_at": "2026-12-16T04:39:52.149068+00:00",
+    "trend_score": 3.49,
+    "status": "pending"
+  },
+  {
     "title": "Carse recalled and in contention for first Test",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
     "summary": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
@@ -309,18 +321,6 @@
     "published_at": "2026-12-13T08:38:52+00:00",
     "collected_at": "2026-12-13T09:41:49.659854+00:00",
     "trend_score": 3.47,
-    "status": "pending"
-  },
-  {
-    "title": "O'Rourke's five keeps New Zealand's victory hopes alive",
-    "url": "https://www.cricinfo.com/ci/content/story/1566784.html?ex_cid=OTC-RSS",
-    "summary": "The fast bowler removed Josh Inglis and Cameron Green on the final morning with Australia left to cling on",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-13T04:37:02+00:00",
-    "collected_at": "2026-12-13T05:57:19.942481+00:00",
-    "trend_score": 3.46,
     "status": "pending"
   },
   {
@@ -621,6 +621,18 @@
     "published_at": "2026-12-13T05:28:04+00:00",
     "collected_at": "2026-12-13T05:57:19.942481+00:00",
     "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
+    "title": "Hamstring injury puts O'Rourke out of remainder of Australia Test series",
+    "url": "https://www.cricinfo.com/ci/content/story/1567168.html?ex_cid=OTC-RSS",
+    "summary": "New Zealand will have to ring in the changes for the Adelaide Test against Australia, with Matt Henry also unlikely to be fit after his disc injury",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-16T03:49:41+00:00",
+    "collected_at": "2026-12-16T04:39:52.149068+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {

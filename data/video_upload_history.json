@@ -567,5 +567,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261216/sports-2026-12-16-658547be45b6.mp4",
     "queued_at": "2026-12-16T04:39:58.593675+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckz74zqeze8qo?at_medium=RSS&at_campaign=rss",
+    "title": "Gago scores twice as West Ham win against Aston Villa",
+    "category": "football",
+    "trend_score": 4.97,
+    "buffer_post_id": "6b2250bb1af6095928c46cce",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261216/sports-2026-12-16-af1550605efc.mp4",
+    "queued_at": "2026-12-16T08:50:03.622343+00:00",
+    "status": "queued_in_buffer"
   }
 ]

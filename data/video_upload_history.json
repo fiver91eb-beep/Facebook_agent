@@ -587,5 +587,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261217/sports-2026-12-17-749dff8141c5.mp4",
     "queued_at": "2026-12-17T05:01:49.327601+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
+    "title": "Man City put three past Austria Vienna but miss out on top four",
+    "category": "football",
+    "trend_score": 6.41,
+    "buffer_post_id": "6b23f82170b907478f26683a",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261217/sports-2026-12-17-81d1da185041.mp4",
+    "queued_at": "2026-12-17T14:56:33.453799+00:00",
+    "status": "queued_in_buffer"
   }
 ]

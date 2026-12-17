@@ -577,5 +577,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261216/sports-2026-12-16-af1550605efc.mp4",
     "queued_at": "2026-12-16T08:50:03.622343+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo?at_medium=RSS&at_campaign=rss",
+    "title": "Root reacts to Baker becoming IPL's most expensive England player",
+    "category": "cricket",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b236cbd4de1011d29fa3c0c",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261217/sports-2026-12-17-749dff8141c5.mp4",
+    "queued_at": "2026-12-17T05:01:49.327601+00:00",
+    "status": "queued_in_buffer"
   }
 ]

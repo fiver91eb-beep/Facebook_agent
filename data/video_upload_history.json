@@ -607,5 +607,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261218/sports-2026-12-18-876fff2225d8.mp4",
     "queued_at": "2026-12-18T04:29:22.330326+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1567480.html?ex_cid=OTC-RSS",
+    "title": "PSL confident of financial sustainability after record deals for Marsh, Livingstone",
+    "category": "cricket",
+    "trend_score": 3.5,
+    "buffer_post_id": "6b25478102443b01c3e96dee",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261218/sports-2026-12-18-f4fe672ecf93.mp4",
+    "queued_at": "2026-12-18T14:47:29.818165+00:00",
+    "status": "queued_in_buffer"
   }
 ]

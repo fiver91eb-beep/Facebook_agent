@@ -597,5 +597,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261217/sports-2026-12-17-81d1da185041.mp4",
     "queued_at": "2026-12-17T14:56:33.453799+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+    "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+    "category": "football",
+    "trend_score": 6.4,
+    "buffer_post_id": "6b24b6a21944729d88ab6ede",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261218/sports-2026-12-18-876fff2225d8.mp4",
+    "queued_at": "2026-12-18T04:29:22.330326+00:00",
+    "status": "queued_in_buffer"
   }
 ]

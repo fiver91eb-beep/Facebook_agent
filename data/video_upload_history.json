@@ -617,5 +617,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261218/sports-2026-12-18-f4fe672ecf93.mp4",
     "queued_at": "2026-12-18T14:47:29.818165+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+    "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+    "category": "football",
+    "trend_score": 6.49,
+    "buffer_post_id": "6b2606c4b69b913abb9f6b66",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261219/sports-2026-12-19-f357cac37dd2.mp4",
+    "queued_at": "2026-12-19T04:23:33.004664+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -627,5 +627,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261219/sports-2026-12-19-f357cac37dd2.mp4",
     "queued_at": "2026-12-19T04:23:33.004664+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/equestrian/videos/cj62p2lv31k4o?at_medium=RSS&at_campaign=rss",
+    "title": "Dujardin wins record seventh London dressage title",
+    "category": "cricket",
+    "trend_score": 6.43,
+    "buffer_post_id": "6b268cd4f5ecdd771cc8c3b1",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261219/sports-2026-12-19-15fd22404ce7.mp4",
+    "queued_at": "2026-12-19T13:55:32.458929+00:00",
+    "status": "queued_in_buffer"
   }
 ]

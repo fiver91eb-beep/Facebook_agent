@@ -528,18 +528,6 @@
     "status": "pending"
   },
   {
-    "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-17T22:30:26+00:00",
-    "collected_at": "2026-12-18T04:29:16.107262+00:00",
-    "trend_score": 3.33,
-    "status": "pending"
-  },
-  {
     "title": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
     "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
     "summary": "Latest scorecard as Sydney Thunder face Sydney Sixers in the Big Bash League.",
@@ -753,6 +741,18 @@
     "published_at": "2026-12-18T12:21:48+00:00",
     "collected_at": "2026-12-18T12:53:40.709361+00:00",
     "trend_score": 1.99,
+    "status": "pending"
+  },
+  {
+    "title": "State of play as European football enters winter break",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&at_campaign=rss",
+    "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-20T22:18:55+00:00",
+    "collected_at": "2026-12-20T23:10:03.812364+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
@@ -1687,18 +1687,6 @@
     "content_type": "story",
     "source": "BBC Sport",
     "published_at": "2026-12-17T23:14:55+00:00",
-    "collected_at": "2026-12-18T04:29:16.107262+00:00",
-    "trend_score": 1.85,
-    "status": "pending"
-  },
-  {
-    "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
-    "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-17T23:09:32+00:00",
     "collected_at": "2026-12-18T04:29:16.107262+00:00",
     "trend_score": 1.85,
     "status": "pending"

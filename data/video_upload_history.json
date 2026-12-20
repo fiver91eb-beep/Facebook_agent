@@ -637,5 +637,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261219/sports-2026-12-19-15fd22404ce7.mp4",
     "queued_at": "2026-12-19T13:55:32.458929+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
+    "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+    "category": "football",
+    "trend_score": 6.39,
+    "buffer_post_id": "6b2753bbba690c34a11b5965",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261220/sports-2026-12-20-34b97220e50b.mp4",
+    "queued_at": "2026-12-20T04:04:11.569917+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -647,5 +647,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261220/sports-2026-12-20-34b97220e50b.mp4",
     "queued_at": "2026-12-20T04:04:11.569917+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+    "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+    "category": "football",
+    "trend_score": 4.98,
+    "buffer_post_id": "6b27e19567ef00e8584f515e",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261220/sports-2026-12-20-5293f56f63a1.mp4",
+    "queued_at": "2026-12-20T14:09:26.002195+00:00",
+    "status": "queued_in_buffer"
   }
 ]

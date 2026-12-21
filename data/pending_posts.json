@@ -48,6 +48,18 @@
     "status": "pending"
   },
   {
+    "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+    "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T15:18:02+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 4.99,
+    "status": "pending"
+  },
+  {
     "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
     "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
     "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
@@ -312,6 +324,18 @@
     "status": "pending"
   },
   {
+    "title": "Buzz off! Swarm of bees stops game in Benin",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss",
+    "summary": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T13:11:29+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 4.93,
+    "status": "pending"
+  },
+  {
     "title": "NZ declare to set up potential thriller v Australia",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
     "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
@@ -381,6 +405,18 @@
     "published_at": "2026-12-20T23:17:20+00:00",
     "collected_at": "2026-12-21T04:36:58.868865+00:00",
     "trend_score": 4.85,
+    "status": "pending"
+  },
+  {
+    "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+    "category": "football",
+    "content_type": "video",
+    "source": "BBC Sport",
+    "published_at": "2026-12-20T22:21:59+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 4.52,
     "status": "pending"
   },
   {
@@ -480,18 +516,6 @@
     "status": "pending"
   },
   {
-    "title": "Emotional Tenerife dedicate win to team-mate who died after collision",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
-    "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T10:22:59+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 3.43,
-    "status": "pending"
-  },
-  {
     "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
     "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
     "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
@@ -540,15 +564,27 @@
     "status": "pending"
   },
   {
-    "title": "Plimmer century aces chase as New Zealand take 1-0 lead",
-    "url": "https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS",
-    "summary": "Bangladesh could not put up much of a fight after scoring 224 in the opening ODI",
+    "title": "'Pretty surreal, isn't it?' - New Zealand's match-winners celebrate drought-breaking win",
+    "url": "https://www.cricinfo.com/ci/content/story/1567899.html?ex_cid=OTC-RSS",
+    "summary": "Australia suffered a seven-wicket collapse in the final session of the Adelaide Test for New Zealand to get their first Test win in Australia in 15 years",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T07:38:33+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 3.35,
+    "published_at": "2026-12-21T09:48:43+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 3.34,
+    "status": "pending"
+  },
+  {
+    "title": "New Zealand pull off last-gasp win over Australia",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
+    "summary": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T09:41:04+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 3.34,
     "status": "pending"
   },
   {
@@ -648,15 +684,15 @@
     "status": "pending"
   },
   {
-    "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
-    "url": "https://www.cricinfo.com/ci/content/story/1567575.html?ex_cid=OTC-RSS",
-    "summary": "Australia's openers Litchifield and Voll put on 148 in a game in which only 33 overs were possible",
-    "category": "cricket",
+    "title": "No doubt Celtic still need McGregor, says Jackson",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+    "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "category": "football",
     "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T12:46:44+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 2.0,
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T15:06:43+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.99,
     "status": "pending"
   },
   {
@@ -756,39 +792,27 @@
     "status": "pending"
   },
   {
-    "title": "Maxwell fifty seals tense five-wicket chase for Melbourne Stars",
-    "url": "https://www.cricinfo.com/ci/content/story/1567579.html?ex_cid=OTC-RSS",
-    "summary": "Peter Siddle's 1 for 28 in the first innings kept Strikers to 155 for 5 in the first innings despite Mackenzie Harvey's 33-ball 48",
+    "title": "Ben Stokes to lead KKR in IPL 2027",
+    "url": "https://www.cricinfo.com/ci/content/story/1567921.html?ex_cid=OTC-RSS",
+    "summary": "Stokes has led only twice in T20 cricket, in the Hundred in 2021",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T12:30:47+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.99,
+    "published_at": "2026-12-21T14:58:04+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
-    "title": "Players will be happy to join Man City - Maresca",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+    "title": "Martinez confirmed as new USA manager",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+    "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-18T12:29:26+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.99,
-    "status": "pending"
-  },
-  {
-    "title": "Swindon leave 'mediocre' training ground",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o?at_medium=RSS&at_campaign=rss",
-    "summary": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T12:21:48+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.99,
+    "published_at": "2026-12-21T14:52:15+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.98,
     "status": "pending"
   },
   {
@@ -948,27 +972,15 @@
     "status": "pending"
   },
   {
-    "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
-    "url": "https://www.cricinfo.com/ci/content/story/1567583.html?ex_cid=OTC-RSS",
-    "summary": "Poor displays at Wanderers compounded by becoming 'global story within the game', says KP",
+    "title": "Vidler four-for, Weibgen's blazing fifty lead Heat to back-to-back wins",
+    "url": "https://www.cricinfo.com/ci/content/story/1567924.html?ex_cid=OTC-RSS",
+    "summary": "Melbourne Stars were bowled out for 149, and suffered a loss after starting the season with a win",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T13:56:18+00:00",
-    "collected_at": "2026-12-18T14:47:21.464601+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
-    "title": "Sri Lanka seek a slice of history in Ahmedabad decider",
-    "url": "https://www.cricinfo.com/ci/content/story/1567569.html?ex_cid=OTC-RSS",
-    "summary": "With Rohit in sublime touch, India will be looking for greater support down the order",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T12:02:44+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.98,
+    "published_at": "2026-12-21T14:24:51+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -1044,15 +1056,39 @@
     "status": "pending"
   },
   {
-    "title": "Pochettino happy with Rashford talks over nightclub appearance",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-18T11:52:33+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.97,
+    "published_at": "2026-12-21T14:14:15+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
+    "title": "India and Sri Lanka meet in Rajkot mismatch",
+    "url": "https://www.cricinfo.com/ci/content/story/1567920.html?ex_cid=OTC-RSS",
+    "summary": "India have been utterly dominant in T20Is while this is SL's weakest format",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T14:11:42+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.96,
+    "status": "pending"
+  },
+  {
+    "title": "Nicholas Pooran named LSG captain for IPL 2027",
+    "url": "https://www.cricinfo.com/ci/content/story/1567915.html?ex_cid=OTC-RSS",
+    "summary": "Pooran takes over from Pant, who was traded to Delhi Capitals",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T13:58:46+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.96,
     "status": "pending"
   },
   {
@@ -1100,30 +1136,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-19T18:09:04+00:00",
     "collected_at": "2026-12-19T19:36:44.653712+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "New Zealand's Matt Fisher joins Leicestershire for T20 Blast",
-    "url": "https://www.cricinfo.com/ci/content/story/1567566.html?ex_cid=OTC-RSS",
-    "summary": "Kiwi fast bowler made international debut in 2025 and impressed in recent white-ball series against India",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T11:33:39+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Leicestershire sign paceman Fisher for T20 Blast",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
-    "summary": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T11:18:08+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
     "trend_score": 1.96,
     "status": "pending"
   },
@@ -1232,30 +1244,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-18T18:45:50+00:00",
     "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Arsenal to face PSG in Champions League play-off",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-    "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T12:57:18+00:00",
-    "collected_at": "2026-12-18T14:47:21.464601+00:00",
-    "trend_score": 1.95,
-    "status": "pending"
-  },
-  {
-    "title": "Ollie Robinson frustrates South Africa with bat and ball",
-    "url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-    "summary": "Ollie Robinson finished 47 not out in England's innings then claimed the early wicket of Marques Ackerman",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T10:58:02+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
     "trend_score": 1.95,
     "status": "pending"
   },
@@ -1380,6 +1368,30 @@
     "status": "pending"
   },
   {
+    "title": "England assistant Barry on Ipswich job shortlist",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+    "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T12:35:27+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.92,
+    "status": "pending"
+  },
+  {
+    "title": "'Let's speak again after the next Test' - Ackerman talks tough after Wanderers loss",
+    "url": "https://www.cricinfo.com/ci/content/story/1567893.html?ex_cid=OTC-RSS",
+    "summary": "\"We don't have a choice. We've got to make sure that we win the next game to keep the series alive,\" Ackerman says after South Africa lost the first Test",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T12:32:40+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.92,
+    "status": "pending"
+  },
+  {
     "title": "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
     "url": "https://www.cricinfo.com/ci/content/story/1567843.html?ex_cid=OTC-RSS",
     "summary": "The left-arm spinner has picked up a hamstring problem after fielding in Adelaide while Rocchiccioli hopes to be available for some part of the India series",
@@ -1404,15 +1416,15 @@
     "status": "pending"
   },
   {
-    "title": "Why the Scottish Premiership is Europe's most entertaining league",
-    "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-    "category": "football",
+    "title": "Atkinson revels in new-ball role as England undergo a changing of the guard",
+    "url": "https://www.cricinfo.com/ci/content/story/1567916.html?ex_cid=OTC-RSS",
+    "summary": "\"There are better relationships with people in higher positions,\" says fast bowler who promises to go \"all guns blazing\" in the second Test against South Africa",
+    "category": "cricket",
     "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T10:04:51+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.92,
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T12:15:19+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.91,
     "status": "pending"
   },
   {
@@ -1452,6 +1464,30 @@
     "status": "pending"
   },
   {
+    "title": "I block critics on social media - Kerkez",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+    "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T12:01:07+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.9,
+    "status": "pending"
+  },
+  {
+    "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+    "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T12:00:06+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.9,
+    "status": "pending"
+  },
+  {
     "title": "Harmanpreet narrowly misses ton as India race to 366",
     "url": "https://www.cricinfo.com/ci/content/story/1567717.html?ex_cid=OTC-RSS",
     "summary": "Mandhana, Shafali and Ghosh scored brisk fifties to help India post their fourth-highest total in women's ODIs",
@@ -1476,15 +1512,15 @@
     "status": "pending"
   },
   {
-    "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-    "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-    "category": "football",
+    "title": "Nepal, UAE, Namibia, Jersey progress to World Cup Qualifier",
+    "url": "https://www.cricinfo.com/ci/content/story/1567912.html?ex_cid=OTC-RSS",
+    "summary": "While UAE retained their ODI status, Canada lost theirs while Jersey got ODI status for the first time",
+    "category": "cricket",
     "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T09:15:33+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.9,
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T11:44:12+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.89,
     "status": "pending"
   },
   {
@@ -1533,6 +1569,30 @@
     "published_at": "2026-12-18T16:30:08+00:00",
     "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.89,
+    "status": "pending"
+  },
+  {
+    "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o?at_medium=RSS&at_campaign=rss",
+    "summary": "Burton boss Gary Bowyer explains why winning at the seaside fair in Blackpool helped set his side up for victory.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T10:56:58+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.87,
+    "status": "pending"
+  },
+  {
+    "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+    "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T10:44:59+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.87,
     "status": "pending"
   },
   {
@@ -1596,39 +1656,15 @@
     "status": "pending"
   },
   {
-    "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
-    "category": "football",
+    "title": "Jersey get ODI status & move closer to World Cup",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+    "summary": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
+    "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-18T08:15:28+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.87,
-    "status": "pending"
-  },
-  {
-    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-    "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T08:13:49+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.87,
-    "status": "pending"
-  },
-  {
-    "title": "Brazil striker Endrick wants to leave Real Madrid",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T08:02:40+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.87,
+    "published_at": "2026-12-21T10:37:25+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.86,
     "status": "pending"
   },
   {
@@ -1652,18 +1688,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-19T22:58:57+00:00",
     "collected_at": "2026-12-20T04:04:04.603744+00:00",
-    "trend_score": 1.86,
-    "status": "pending"
-  },
-  {
-    "title": "NIFL concerned by possible 'protests and blockades' before Linfield v Cliftonville",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo?at_medium=RSS&at_campaign=rss",
-    "summary": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and Cliftonville.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T15:27:04+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.86,
     "status": "pending"
   },
@@ -1692,42 +1716,6 @@
     "status": "pending"
   },
   {
-    "title": "CA chief offers support to Marsh amid IPL vs PSL power struggle",
-    "url": "https://www.cricinfo.com/ci/content/story/1567596.html?ex_cid=OTC-RSS",
-    "summary": "Todd Greenberg says \"no doubt there'll be more of this coming. We have to be attuned to it.\"",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T15:07:04+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.85,
-    "status": "pending"
-  },
-  {
-    "title": "Rays of hope in difficult times - what to look out for in the EFL",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss",
-    "summary": "Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T14:51:08+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.85,
-    "status": "pending"
-  },
-  {
-    "title": "Henry ton, Campbelle 97 help West Indies level series against Pakistan",
-    "url": "https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS",
-    "summary": "The pair combined for a 187-run stand that set up a 39-run victory in the second ODI",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T07:35:33+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.85,
-    "status": "pending"
-  },
-  {
     "title": "Man Utd's January signings need 'mentality for a relegation battle'",
     "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
     "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
@@ -1752,15 +1740,15 @@
     "status": "pending"
   },
   {
-    "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
-    "summary": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
-    "category": "football",
+    "title": "Pocognoli - from humble beginnings to Scotland job",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo?at_medium=RSS&at_campaign=rss",
+    "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
+    "category": "cricket",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-18T07:11:21+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.84,
+    "published_at": "2026-12-21T09:20:06+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.83,
     "status": "pending"
   },
   {
@@ -1776,15 +1764,15 @@
     "status": "pending"
   },
   {
-    "title": "Who am I? Plus today's other quizzes",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "football",
+    "title": "'Don't want to make the wrong people mad' - Phillips on staying with the IPL",
+    "url": "https://www.cricinfo.com/ci/content/story/1567894.html?ex_cid=OTC-RSS",
+    "summary": "\"With GT saying they were going to retain me before anything else happened, it's only right to be able to honour the contract,\" Glenn Phillips says",
+    "category": "cricket",
     "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T06:31:14+00:00",
-    "collected_at": "2026-12-18T12:53:40.709361+00:00",
-    "trend_score": 1.82,
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T08:35:00+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.81,
     "status": "pending"
   },
   {
@@ -1797,6 +1785,78 @@
     "published_at": "2026-12-20T05:30:15+00:00",
     "collected_at": "2026-12-20T12:27:08.488239+00:00",
     "trend_score": 1.81,
+    "status": "pending"
+  },
+  {
+    "title": "Injured Pretorius out for six weeks, to miss first half of SA20",
+    "url": "https://www.cricinfo.com/ci/content/story/1567888.html?ex_cid=OTC-RSS",
+    "summary": "Pretorius will undergo surgery on Monday and will need around six weeks to make a complete recovery",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T07:34:03+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.78,
+    "status": "pending"
+  },
+  {
+    "title": "Who am I? Plus today's other quizzes",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+    "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T07:18:55+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.77,
+    "status": "pending"
+  },
+  {
+    "title": "Green and Melie Kerr hammer Bangladesh to give New Zealand ODI series",
+    "url": "https://www.cricinfo.com/ci/content/story/1567875.html?ex_cid=OTC-RSS",
+    "summary": "Bangladesh were never in the contest in the second ODI, putting up just 194 for 9 and then seeing the total being overhauled with 73 balls left in the 46-overs-a-side game",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T07:05:40+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.76,
+    "status": "pending"
+  },
+  {
+    "title": "'I felt I was representing all girls' - life as a female Premier League official",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+    "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T06:49:31+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.76,
+    "status": "pending"
+  },
+  {
+    "title": "Professional & disciplined England is just what was needed - Agnew",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+    "summary": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T06:23:45+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.74,
+    "status": "pending"
+  },
+  {
+    "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
+    "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T04:24:23+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.69,
     "status": "pending"
   },
   {
@@ -1821,6 +1881,30 @@
     "published_at": "2026-12-20T00:00:00+00:00",
     "collected_at": "2026-12-20T12:27:08.488239+00:00",
     "trend_score": 1.65,
+    "status": "pending"
+  },
+  {
+    "title": "Football Daily",
+    "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
+    "summary": "But did this game show why they won’t be there for long? Nedum Onuoha joins Rick & Lloyd.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.57,
+    "status": "pending"
+  },
+  {
+    "title": "Heat beat Stars by five wickets - Big Bash scorecard",
+    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255?at_medium=RSS&at_campaign=rss",
+    "summary": "Latest scorecard as Melbourne Stars face Brisbane Heat in the Big Bash League.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "collected_at": "2026-12-21T15:34:40.554027+00:00",
+    "trend_score": 1.57,
     "status": "pending"
   }
 ]

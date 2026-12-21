@@ -36,18 +36,6 @@
     "status": "pending"
   },
   {
-    "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-    "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T16:35:49+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 6.39,
-    "status": "pending"
-  },
-  {
     "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
     "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
     "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
@@ -432,6 +420,18 @@
     "status": "pending"
   },
   {
+    "title": "Hermann's match-saving 104* for SA A leaves series against England Lions drawn",
+    "url": "https://www.cricinfo.com/ci/content/story/1567936.html?ex_cid=OTC-RSS",
+    "summary": "Bedingham and Hermann saw the final day through after Thomas Rew and Vasconcelos' fifties for Lions",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T17:02:00+00:00",
+    "collected_at": "2026-12-21T17:40:56.496380+00:00",
+    "trend_score": 3.48,
+    "status": "pending"
+  },
+  {
     "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
     "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
     "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
@@ -548,18 +548,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-20T15:26:22+00:00",
     "collected_at": "2026-12-20T19:51:01.718686+00:00",
-    "trend_score": 3.38,
-    "status": "pending"
-  },
-  {
-    "title": "Eustace wants openness and honesty around Derby takeover",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o?at_medium=RSS&at_campaign=rss",
-    "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T15:53:47+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 3.38,
     "status": "pending"
   },
@@ -972,6 +960,18 @@
     "status": "pending"
   },
   {
+    "title": "Test Match Special Podcast",
+    "url": "https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss",
+    "summary": "Reaction and analysis as New Zealand claim only their 4th Test Match win in Australia.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T16:30:00+00:00",
+    "collected_at": "2026-12-21T17:40:56.496380+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Vidler four-for, Weibgen's blazing fifty lead Heat to back-to-back wins",
     "url": "https://www.cricinfo.com/ci/content/story/1567924.html?ex_cid=OTC-RSS",
     "summary": "Melbourne Stars were bowled out for 149, and suffered a loss after starting the season with a win",
@@ -1140,6 +1140,18 @@
     "status": "pending"
   },
   {
+    "title": "Kusal looks to 'create new players and a new team' ahead of T20Is against India",
+    "url": "https://www.cricinfo.com/ci/content/story/1567933.html?ex_cid=OTC-RSS",
+    "summary": "SL captain called 21-year-old Jayawardena as their \"next opener\", and highlighted spinners' experience in overseas leagues",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-21T15:55:42+00:00",
+    "collected_at": "2026-12-21T17:40:56.496380+00:00",
+    "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
     "title": "Fisher fuels New Zealand belief after Head onslaught",
     "url": "https://www.cricinfo.com/ci/content/story/1567849.html?ex_cid=OTC-RSS",
     "summary": "Fisher struck twice before lunch including the key wicket of Head after he made a rollicking 55, leaving New Zealand eight wickets to win while Australia need 249",
@@ -1245,6 +1257,18 @@
     "published_at": "2026-12-18T18:45:50+00:00",
     "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.95,
+    "status": "pending"
+  },
+  {
+    "title": "Stokes named Kolkata Knight Riders captain",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+    "summary": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-21T15:34:29+00:00",
+    "collected_at": "2026-12-21T17:40:56.496380+00:00",
+    "trend_score": 1.94,
     "status": "pending"
   },
   {
@@ -1428,42 +1452,6 @@
     "status": "pending"
   },
   {
-    "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-    "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T17:19:03+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.91,
-    "status": "pending"
-  },
-  {
-    "title": "Test Match Special Podcast",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
-    "summary": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T17:12:00+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.91,
-    "status": "pending"
-  },
-  {
-    "title": "Why Arsenal spent £850k to make Cushing head coach",
-    "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T17:00:07+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.91,
-    "status": "pending"
-  },
-  {
     "title": "I block critics on social media - Kerkez",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
     "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
@@ -1496,18 +1484,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-19T15:55:52+00:00",
     "collected_at": "2026-12-19T19:36:44.653712+00:00",
-    "trend_score": 1.9,
-    "status": "pending"
-  },
-  {
-    "title": "Football regulator opens investigation into Hull City",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-    "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T16:40:25+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.9,
     "status": "pending"
   },
@@ -1556,18 +1532,6 @@
     "source": "Cricket news from Cricinfo.com",
     "published_at": "2026-12-19T08:22:34+00:00",
     "collected_at": "2026-12-19T12:20:20.223562+00:00",
-    "trend_score": 1.89,
-    "status": "pending"
-  },
-  {
-    "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-    "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T16:30:08+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.89,
     "status": "pending"
   },
@@ -1628,30 +1592,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-19T07:39:44+00:00",
     "collected_at": "2026-12-19T12:20:20.223562+00:00",
-    "trend_score": 1.87,
-    "status": "pending"
-  },
-  {
-    "title": "Superb England take charge of first Test in SA",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-    "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-18T15:48:04+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
-    "trend_score": 1.87,
-    "status": "pending"
-  },
-  {
-    "title": "Chapman stays with United; Turner retained as Sultans captain",
-    "url": "https://www.cricinfo.com/ci/content/story/1567599.html?ex_cid=OTC-RSS",
-    "summary": "Chapman struck a one-year deal worth PKR 7 crore as a direct signing with Islamabad United",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-18T15:35:13+00:00",
-    "collected_at": "2026-12-18T20:23:12.583390+00:00",
     "trend_score": 1.87,
     "status": "pending"
   },

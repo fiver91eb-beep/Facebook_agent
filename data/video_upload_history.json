@@ -657,5 +657,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261220/sports-2026-12-20-5293f56f63a1.mp4",
     "queued_at": "2026-12-20T14:09:26.002195+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal sweep past Charlton for third win in a row under Clarke-Reed",
+    "category": "football",
+    "trend_score": 6.45,
+    "buffer_post_id": "6b28acf00a2e7b2b42bc285a",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261221/sports-2026-12-21-19caf545dfdc.mp4",
+    "queued_at": "2026-12-21T04:37:04.905659+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -667,5 +667,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261221/sports-2026-12-21-19caf545dfdc.mp4",
     "queued_at": "2026-12-21T04:37:04.905659+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+    "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+    "category": "football",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b29d97b8ce2727aa11228f9",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261222/sports-2026-12-22-c50e9f59f6db.mp4",
+    "queued_at": "2026-12-22T01:59:23.253456+00:00",
+    "status": "queued_in_buffer"
   }
 ]

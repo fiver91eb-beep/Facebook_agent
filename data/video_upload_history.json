@@ -677,5 +677,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261222/sports-2026-12-22-c50e9f59f6db.mp4",
     "queued_at": "2026-12-22T01:59:23.253456+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1567991.html?ex_cid=OTC-RSS",
+    "title": "Fraser-McGurk smashes 32-ball century, the fastest in BBL history",
+    "category": "cricket",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b2a59ec0ae31c9840a3473a",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261222/sports-2026-12-22-ac66dd6f9855.mp4",
+    "queued_at": "2026-12-22T11:07:24.526786+00:00",
+    "status": "queued_in_buffer"
   }
 ]

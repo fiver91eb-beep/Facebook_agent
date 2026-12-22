@@ -687,5 +687,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261222/sports-2026-12-22-ac66dd6f9855.mp4",
     "queued_at": "2026-12-22T11:07:24.526786+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1568047.html?ex_cid=OTC-RSS",
+    "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+    "category": "cricket",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b2ac77261d6addee3cbeec2",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261222/sports-2026-12-22-f50002e936f5.mp4",
+    "queued_at": "2026-12-22T18:54:42.671470+00:00",
+    "status": "queued_in_buffer"
   }
 ]

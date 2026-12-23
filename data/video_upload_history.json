@@ -707,5 +707,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261223/sports-2026-12-23-506e096d2bc7.mp4",
     "queued_at": "2026-12-23T11:15:36.523690+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo?at_medium=RSS&at_campaign=rss",
+    "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+    "category": "football",
+    "trend_score": 4.97,
+    "buffer_post_id": "6b2c17689f775da137f209a4",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261223/sports-2026-12-23-099d25f4c4b7.mp4",
+    "queued_at": "2026-12-23T18:48:08.450065+00:00",
+    "status": "queued_in_buffer"
   }
 ]

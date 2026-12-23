@@ -276,30 +276,6 @@
     "status": "pending"
   },
   {
-    "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-    "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
-    "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-20T00:01:47+00:00",
-    "collected_at": "2026-12-20T04:04:04.603744+00:00",
-    "trend_score": 4.89,
-    "status": "pending"
-  },
-  {
-    "title": "Could Valdimarsson have saved Barnes' free-kick?",
-    "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
-    "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
-    "category": "football",
-    "content_type": "video",
-    "source": "BBC Sport",
-    "published_at": "2026-12-20T00:01:33+00:00",
-    "collected_at": "2026-12-20T04:04:04.603744+00:00",
-    "trend_score": 4.89,
-    "status": "pending"
-  },
-  {
     "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
     "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
     "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
@@ -345,6 +321,18 @@
     "published_at": "2026-12-22T10:39:11+00:00",
     "collected_at": "2026-12-22T11:07:18.006133+00:00",
     "trend_score": 3.49,
+    "status": "pending"
+  },
+  {
+    "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
+    "url": "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
+    "summary": "He reached three figures in just 32 balls to smash the previous and though Sydney Sixers started their chase well the target was out of reach",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-22T23:21:52+00:00",
+    "collected_at": "2026-12-23T00:13:56.052504+00:00",
+    "trend_score": 3.48,
     "status": "pending"
   },
   {
@@ -524,18 +512,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-20T19:43:57+00:00",
     "collected_at": "2026-12-20T19:51:01.718686+00:00",
-    "trend_score": 2.0,
-    "status": "pending"
-  },
-  {
-    "title": "Match of the Day",
-    "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
-    "summary": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-19T23:37:55+00:00",
-    "collected_at": "2026-12-19T22:51:02.737896+00:00",
     "trend_score": 2.0,
     "status": "pending"
   },
@@ -1701,18 +1677,6 @@
     "published_at": "2026-12-21T04:24:23+00:00",
     "collected_at": "2026-12-21T15:34:40.554027+00:00",
     "trend_score": 1.69,
-    "status": "pending"
-  },
-  {
-    "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-20T00:00:00+00:00",
-    "collected_at": "2026-12-20T12:27:08.488239+00:00",
-    "trend_score": 1.65,
     "status": "pending"
   },
   {

@@ -717,5 +717,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261223/sports-2026-12-23-099d25f4c4b7.mp4",
     "queued_at": "2026-12-23T18:48:08.450065+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss",
+    "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+    "category": "football",
+    "trend_score": 4.96,
+    "buffer_post_id": "6b2cb37ef3f624c49fbeb852",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261224/sports-2026-12-24-180a33d0fc08.mp4",
+    "queued_at": "2026-12-24T05:54:07.000617+00:00",
+    "status": "queued_in_buffer"
   }
 ]

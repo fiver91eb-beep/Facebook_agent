@@ -727,5 +727,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261224/sports-2026-12-24-180a33d0fc08.mp4",
     "queued_at": "2026-12-24T05:54:07.000617+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+    "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "category": "football",
+    "trend_score": 4.95,
+    "buffer_post_id": "6b2d3a8a61e424a9f89ebc72",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261224/sports-2026-12-24-39593dc08d21.mp4",
+    "queued_at": "2026-12-24T15:30:19.002662+00:00",
+    "status": "queued_in_buffer"
   }
 ]

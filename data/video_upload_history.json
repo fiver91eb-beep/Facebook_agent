@@ -747,5 +747,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261225/sports-2026-12-25-c20138a6bc20.mp4",
     "queued_at": "2026-12-25T05:02:23.154906+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
+    "title": "Carse issued with reprimand following Derby nightclub incident",
+    "category": "cricket",
+    "trend_score": 3.48,
+    "buffer_post_id": "6b2e8c6b3b7750b7ea99790d",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261225/sports-2026-12-25-a7f7587dac75.mp4",
+    "queued_at": "2026-12-25T15:31:56.063931+00:00",
+    "status": "queued_in_buffer"
   }
 ]

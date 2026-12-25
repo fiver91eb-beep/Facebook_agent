@@ -737,5 +737,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261224/sports-2026-12-24-39593dc08d21.mp4",
     "queued_at": "2026-12-24T15:30:19.002662+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "title": "Man City appeal hearing concludes - this is what happens now",
+    "category": "football",
+    "trend_score": 3.49,
+    "buffer_post_id": "6b2df8df9150bd720a1bb283",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261225/sports-2026-12-25-c20138a6bc20.mp4",
+    "queued_at": "2026-12-25T05:02:23.154906+00:00",
+    "status": "queued_in_buffer"
   }
 ]

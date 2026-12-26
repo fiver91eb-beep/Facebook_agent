@@ -12,42 +12,6 @@
     "status": "pending"
   },
   {
-    "title": "Carse issued with reprimand following Derby nightclub incident",
-    "url": "https://www.cricinfo.com/ci/content/story/1568132.html?ex_cid=OTC-RSS",
-    "summary": "Cricket Regulator confirms bowler would have received fine and suspension had he not been stood down from selection",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T13:07:54+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
-    "title": "CA has 'lot of confidence' in McDonald and Bailey",
-    "url": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
-    "summary": "Australia enter their final match of the year having won less than 50% of their matches across formats for 2026",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T10:18:10+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 3.47,
-    "status": "pending"
-  },
-  {
-    "title": "Carse reprimanded by regulator over Derby nightclub incident",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
-    "summary": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T12:01:37+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 3.45,
-    "status": "pending"
-  },
-  {
     "title": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
     "url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS",
     "summary": "He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
@@ -96,6 +60,18 @@
     "status": "pending"
   },
   {
+    "title": "Chohan taken to hospital after collision with team-mate",
+    "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+    "summary": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T13:12:51+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
     "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
     "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
     "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
@@ -105,6 +81,18 @@
     "published_at": "2026-12-24T13:56:24+00:00",
     "collected_at": "2026-12-24T14:04:07.211899+00:00",
     "trend_score": 2.0,
+    "status": "pending"
+  },
+  {
+    "title": "Bavuma fifty but England break fifth-wicket stand before tea",
+    "url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+    "summary": "South Africa still on ropes despite captain's gritty knock after losing four during morning session",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-26T12:56:45+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.99,
     "status": "pending"
   },
   {
@@ -192,27 +180,15 @@
     "status": "pending"
   },
   {
-    "title": "Maresca happy with Donnarumma despite mistakes",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-    "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+    "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+    "summary": "Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-23T13:06:21+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
-    "title": "Jansen returns to Gloucestershire for 2027",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
-    "summary": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T10:34:01+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.98,
+    "published_at": "2026-12-26T12:17:02+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.97,
     "status": "pending"
   },
   {
@@ -240,51 +216,15 @@
     "status": "pending"
   },
   {
-    "title": "Bolton defender Taylor charged with rape",
-    "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
-    "summary": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T12:40:52+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Liam Scott too good as Strikers steamroll Thunder",
-    "url": "https://www.cricinfo.com/ci/content/story/1568133.html?ex_cid=OTC-RSS",
-    "summary": "He took three wickets with the ball and top-scored with the bat",
+    "title": "Davies, Dwarshuis star as Sixers do the double over Heat",
+    "url": "https://www.cricinfo.com/ci/content/story/1568370.html?ex_cid=OTC-RSS",
+    "summary": "Sixers' celebrations were subdued after Jafer Chohan was taken from the field in an ambulance following a collision with Lachlan Shaw",
     "category": "cricket",
     "content_type": "story",
     "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T12:40:41+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "Palmer's mansion burgled as Chelsea played Villa",
-    "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-    "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T10:14:32+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.97,
-    "status": "pending"
-  },
-  {
-    "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
-    "url": "https://www.cricinfo.com/ci/content/story/1568108.html?ex_cid=OTC-RSS",
-    "summary": "Sri Lanka might look at bringing in a quick bowler to replace Maheesh Theekshana while India don't need to tinker with their XI after strolling to a win in the first T20I",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T10:07:52+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.97,
+    "published_at": "2026-12-26T11:40:19+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.96,
     "status": "pending"
   },
   {
@@ -420,18 +360,6 @@
     "status": "pending"
   },
   {
-    "title": "Root, Robinson go top of Test rankings after Johannesburg triumph",
-    "url": "https://www.cricinfo.com/ci/content/story/1568122.html?ex_cid=OTC-RSS",
-    "summary": "England had players topping the Test batting and bowling charts for the first time since 1959",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T09:15:28+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.94,
-    "status": "pending"
-  },
-  {
     "title": "Oxford given January transfer fee restriction",
     "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
     "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
@@ -440,42 +368,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-23T16:07:33+00:00",
     "collected_at": "2026-12-23T18:48:00.654928+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
-    "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-    "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-    "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T11:26:55+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
-    "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-    "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T11:14:22+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
-    "title": "Root and Robinson top ICC Test rankings",
-    "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T08:45:50+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
     "trend_score": 1.93,
     "status": "pending"
   },
@@ -576,18 +468,6 @@
     "status": "pending"
   },
   {
-    "title": "Pope drafted into England Test squad as batting and wicketkeeping cover for South Africa tour",
-    "url": "https://www.cricinfo.com/ci/content/story/1568119.html?ex_cid=OTC-RSS",
-    "summary": "The former England vice-captain was due to fly home with the Lions before the management decided to keep him around",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T08:02:29+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.91,
-    "status": "pending"
-  },
-  {
     "title": "Lancashire sign England Lions paceman Finch",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
     "summary": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
@@ -636,30 +516,6 @@
     "status": "pending"
   },
   {
-    "title": "Todd Murphy stays grounded as he steps into Australia's spin merry-go-round",
-    "url": "https://www.cricinfo.com/ci/content/story/1568116.html?ex_cid=OTC-RSS",
-    "summary": "The Australia spinner said he has 'learned not to get too far ahead' as he vies for a spot as Australia's fourth spinner in four Tests",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T07:19:24+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.89,
-    "status": "pending"
-  },
-  {
-    "title": "Who am I? Plus today's other quizzes",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T07:07:41+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.89,
-    "status": "pending"
-  },
-  {
     "title": "Can upbeat England breach South Africa's fortress?",
     "url": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS",
     "summary": "South Africa have won 25 out of 31 Tests at SuperSport Park, with three draws and three defeats - the most recent of which came against India in 2021",
@@ -696,15 +552,51 @@
     "status": "pending"
   },
   {
-    "title": "'What happened to us can happen today' - Man Utd's relegation warning",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-    "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+    "title": "How to follow the Premier League on the BBC this weekend",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+    "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-23T06:57:24+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.88,
+    "published_at": "2026-12-26T08:39:06+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.87,
+    "status": "pending"
+  },
+  {
+    "title": "Why Donnarumma is struggling - and what Man City should do",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+    "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T08:28:00+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.87,
+    "status": "pending"
+  },
+  {
+    "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo?at_medium=RSS&at_campaign=rss",
+    "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T08:27:40+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.87,
+    "status": "pending"
+  },
+  {
+    "title": "South Africa bat, bring in Bedingham, de Zorzi and Paterson",
+    "url": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS",
+    "summary": "Jamie Smith returned in place of Asa Tribe in England's only change to winning XI",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-26T08:25:22+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.87,
     "status": "pending"
   },
   {
@@ -741,6 +633,18 @@
     "published_at": "2026-12-25T16:12:37+00:00",
     "collected_at": "2026-12-25T21:10:51.843349+00:00",
     "trend_score": 1.86,
+    "status": "pending"
+  },
+  {
+    "title": "Milestone a testament to Jamieson's 'character, resilience, work ethic'",
+    "url": "https://www.cricinfo.com/ci/content/story/1568349.html?ex_cid=OTC-RSS",
+    "summary": "\"It's probably taken a lot more than what we all see,\" Matt Henry says of Kyle Jamieson, who returned to Test cricket in 2026 after two years out with a rare problem in his back",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-26T07:58:16+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.85,
     "status": "pending"
   },
   {
@@ -792,15 +696,51 @@
     "status": "pending"
   },
   {
-    "title": "The lost art of nicknames, and why Brazilians are dropping them",
-    "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
-    "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+    "title": "Who am I? Plus today's other quizzes",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
     "category": "football",
     "content_type": "story",
     "source": "BBC Sport",
-    "published_at": "2026-12-23T07:20:22+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
-    "trend_score": 1.82,
+    "published_at": "2026-12-26T06:27:25+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.81,
+    "status": "pending"
+  },
+  {
+    "title": "The reasons behind Liverpool's curious running stats",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+    "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T06:25:23+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.81,
+    "status": "pending"
+  },
+  {
+    "title": "Unlicensed betting sponsors to be banned from Premier League",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+    "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T06:07:10+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.8,
+    "status": "pending"
+  },
+  {
+    "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
+    "url": "https://www.cricinfo.com/ci/content/story/1568344.html?ex_cid=OTC-RSS",
+    "summary": "Both players suffered hamstring issues in Adelaide and missed the Melbourne Test but the India tour will factor into decision-making, for Starc in particular",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-26T06:06:25+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.8,
     "status": "pending"
   },
   {
@@ -825,6 +765,18 @@
     "published_at": "2026-12-24T06:20:16+00:00",
     "collected_at": "2026-12-24T14:04:07.211899+00:00",
     "trend_score": 1.79,
+    "status": "pending"
+  },
+  {
+    "title": "Sydney Sixers beat Brisbane Heat by 27 runs - Big Bash scorecard",
+    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243259?at_medium=RSS&at_campaign=rss",
+    "summary": "Latest scorecard as Sydney Sixers face Brisbane Heat in the Big Bash League.",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-26T00:00:00+00:00",
+    "collected_at": "2026-12-26T13:15:20.136520+00:00",
+    "trend_score": 1.63,
     "status": "pending"
   },
   {

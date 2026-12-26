@@ -24,18 +24,6 @@
     "status": "pending"
   },
   {
-    "title": "Fraser-McGurk's record BBL hundreds sets up Renegades victory",
-    "url": "https://www.cricinfo.com/ci/content/story/1568086.html?ex_cid=OTC-RSS",
-    "summary": "He reached three figures in just 32 balls to smash the previous and though Sydney Sixers started their chase well the target was out of reach",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-22T23:21:52+00:00",
-    "collected_at": "2026-12-23T00:13:56.052504+00:00",
-    "trend_score": 3.48,
-    "status": "pending"
-  },
-  {
     "title": "CA has 'lot of confidence' in McDonald and Bailey",
     "url": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
     "summary": "Australia enter their final match of the year having won less than 50% of their matches across formats for 2026",
@@ -356,18 +344,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-23T21:39:20+00:00",
     "collected_at": "2026-12-23T23:04:04.455696+00:00",
-    "trend_score": 1.96,
-    "status": "pending"
-  },
-  {
-    "title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
-    "url": "https://www.cricinfo.com/ci/content/story/1568097.html?ex_cid=OTC-RSS",
-    "summary": "Ishan Kishan has been named the vice-captain, Rohit Sharma and Virat Kohli are both in the squad, and there's no place for Vaibhav Sooryavanshi yet",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-23T04:50:23+00:00",
-    "collected_at": "2026-12-23T06:08:05.889467+00:00",
     "trend_score": 1.96,
     "status": "pending"
   },
@@ -792,6 +768,18 @@
     "status": "pending"
   },
   {
+    "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
+    "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
+    "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-25T23:37:45+00:00",
+    "collected_at": "2026-12-26T05:00:20.986094+00:00",
+    "trend_score": 1.85,
+    "status": "pending"
+  },
+  {
     "title": "BBC Sport's big cricket quiz of the year",
     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
     "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
@@ -864,18 +852,6 @@
     "status": "pending"
   },
   {
-    "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-    "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-    "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T00:52:55+00:00",
-    "collected_at": "2026-12-23T11:15:26.962626+00:00",
-    "trend_score": 1.71,
-    "status": "pending"
-  },
-  {
     "title": "India v Sri Lanka - second T20 scorecard",
     "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss",
     "summary": "Latest scorecard as India face Sri Lanka in the second T20 international in Cuttack.",
@@ -896,18 +872,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-24T00:00:00+00:00",
     "collected_at": "2026-12-24T14:04:07.211899+00:00",
-    "trend_score": 1.61,
-    "status": "pending"
-  },
-  {
-    "title": "Strikers beat Thunder by four wickets - Big Bash scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard as Adelaide Strikers face Sydney Thunder in the Big Bash League.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-23T00:00:00+00:00",
-    "collected_at": "2026-12-23T13:55:36.624930+00:00",
     "trend_score": 1.61,
     "status": "pending"
   }

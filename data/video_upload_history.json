@@ -757,5 +757,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261225/sports-2026-12-25-a7f7587dac75.mp4",
     "queued_at": "2026-12-25T15:31:56.063931+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1568124.html?ex_cid=OTC-RSS",
+    "title": "CA has 'lot of confidence' in McDonald and Bailey",
+    "category": "cricket",
+    "trend_score": 3.47,
+    "buffer_post_id": "6b2f49ed1190b2fe84e10775",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261226/sports-2026-12-26-12ff2a121d57.mp4",
+    "queued_at": "2026-12-26T05:00:30.131324+00:00",
+    "status": "queued_in_buffer"
   }
 ]

@@ -787,5 +787,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261227/sports-2026-12-27-e26ac6472733.mp4",
     "queued_at": "2026-12-27T04:50:27.900182+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+    "category": "football",
+    "trend_score": 4.97,
+    "buffer_post_id": "6b312a44d0309689438ec9c8",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261227/sports-2026-12-27-56ac480e664d.mp4",
+    "queued_at": "2026-12-27T15:09:56.471222+00:00",
+    "status": "queued_in_buffer"
   }
 ]

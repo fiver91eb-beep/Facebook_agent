@@ -807,5 +807,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261228/sports-2026-12-28-9ec29a3dcfb9.mp4",
     "queued_at": "2026-12-28T05:17:12.080380+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal goal was handball - Frank",
+    "category": "football",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b32adc89efd29bb472e95dd",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261228/sports-2026-12-28-abbb5d66e369.mp4",
+    "queued_at": "2026-12-28T18:43:20.663526+00:00",
+    "status": "queued_in_buffer"
   }
 ]

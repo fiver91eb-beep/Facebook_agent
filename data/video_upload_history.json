@@ -797,5 +797,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261227/sports-2026-12-27-56ac480e664d.mp4",
     "queued_at": "2026-12-27T15:09:56.471222+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+    "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "category": "cricket",
+    "trend_score": 6.48,
+    "buffer_post_id": "6b31f0d731208f43e1db98f6",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261228/sports-2026-12-28-9ec29a3dcfb9.mp4",
+    "queued_at": "2026-12-28T05:17:12.080380+00:00",
+    "status": "queued_in_buffer"
   }
 ]

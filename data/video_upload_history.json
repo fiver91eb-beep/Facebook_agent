@@ -817,5 +817,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261228/sports-2026-12-28-abbb5d66e369.mp4",
     "queued_at": "2026-12-28T18:43:20.663526+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
+    "title": "Johnson and Jacobs star for Heat in Gabba thriller",
+    "category": "cricket",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b33a2170b119a85eac8e960",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261229/sports-2026-12-29-53a2346b64cf.mp4",
+    "queued_at": "2026-12-29T12:05:43.629754+00:00",
+    "status": "queued_in_buffer"
   }
 ]

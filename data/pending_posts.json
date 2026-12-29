@@ -624,6 +624,18 @@
     "status": "pending"
   },
   {
+    "title": "Weatherald falls but positive morning lifts Australia's spirits",
+    "url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+    "summary": "Kyle Jamieson made the breakthrough for New Zealand but their lead was whittled down briskly",
+    "category": "cricket",
+    "content_type": "story",
+    "source": "Cricket news from Cricinfo.com",
+    "published_at": "2026-12-29T01:47:38+00:00",
+    "collected_at": "2026-12-29T02:50:09.468706+00:00",
+    "trend_score": 1.97,
+    "status": "pending"
+  },
+  {
     "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
     "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
     "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
@@ -1224,18 +1236,6 @@
     "status": "pending"
   },
   {
-    "title": "Jamieson, Henry return as New Zealand opt to bowl on green tinged MCG pitch",
-    "url": "https://www.cricinfo.com/ci/content/story/1568328.html?ex_cid=OTC-RSS",
-    "summary": "Jamieson and Henry replace Duffy and Fisher while Australia make four changes with Weatherald, Cummins, Hazlewood and Murphy included",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-25T23:37:45+00:00",
-    "collected_at": "2026-12-26T05:00:20.986094+00:00",
-    "trend_score": 1.85,
-    "status": "pending"
-  },
-  {
     "title": "Miller returns to full-strength South Africa squad for England ODIs",
     "url": "https://www.cricinfo.com/ci/content/story/1568664.html?ex_cid=OTC-RSS",
     "summary": "Dewald Brevis has been left out on form while Lhuan-dre Pretorius is out with a thumb fracture",
@@ -1448,18 +1448,6 @@
     "source": "BBC Sport",
     "published_at": "2026-12-27T00:00:00+00:00",
     "collected_at": "2026-12-27T13:27:31.288044+00:00",
-    "trend_score": 1.63,
-    "status": "pending"
-  },
-  {
-    "title": "Sydney Sixers beat Brisbane Heat by 27 runs - Big Bash scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243259?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard as Sydney Sixers face Brisbane Heat in the Big Bash League.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-26T00:00:00+00:00",
-    "collected_at": "2026-12-26T13:15:20.136520+00:00",
     "trend_score": 1.63,
     "status": "pending"
   }

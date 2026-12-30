@@ -847,5 +847,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261230/sports-2026-12-30-ba6f6861c475.mp4",
     "queued_at": "2026-12-30T05:28:57.462297+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.cricinfo.com/ci/content/story/1568850.html?ex_cid=OTC-RSS",
+    "title": "Andhra storm into quarters as TN bow out; Jaiswal ton powers Mumbai",
+    "category": "cricket",
+    "trend_score": 4.99,
+    "buffer_post_id": "6b352b90066df54c8293f123",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261230/sports-2026-12-30-adf741c0f652.mp4",
+    "queued_at": "2026-12-30T16:04:32.612227+00:00",
+    "status": "queued_in_buffer"
   }
 ]

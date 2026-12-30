@@ -837,5 +837,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261230/sports-2026-12-30-0332ac0d5787.mp4",
     "queued_at": "2026-12-29T22:03:28.963849+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+    "title": "Five star Leeds thrash Hull to move into top four",
+    "category": "football",
+    "trend_score": 6.31,
+    "buffer_post_id": "6b34969983506ddadd19f750",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261230/sports-2026-12-30-ba6f6861c475.mp4",
+    "queued_at": "2026-12-30T05:28:57.462297+00:00",
+    "status": "queued_in_buffer"
   }
 ]

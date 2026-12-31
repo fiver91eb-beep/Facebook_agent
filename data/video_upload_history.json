@@ -857,5 +857,15 @@
     "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261230/sports-2026-12-30-adf741c0f652.mp4",
     "queued_at": "2026-12-30T16:04:32.612227+00:00",
     "status": "queued_in_buffer"
+  },
+  {
+    "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
+    "title": "Coventry can't afford defensive errors - Warnock",
+    "category": "football",
+    "trend_score": 6.35,
+    "buffer_post_id": "6b35e87c2d966fc1e30253a2",
+    "video_url": "https://github.com/fiver91eb-beep/Facebook_agent/releases/download/sports-media-20261231/sports-2026-12-31-e0a122688aba.mp4",
+    "queued_at": "2026-12-31T05:30:36.391272+00:00",
+    "status": "queued_in_buffer"
   }
 ]

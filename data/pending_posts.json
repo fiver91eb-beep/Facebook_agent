@@ -72,18 +72,6 @@
     "status": "pending"
   },
   {
-    "title": "Johnson and Jacobs star for Heat in Gabba thriller",
-    "url": "https://www.cricinfo.com/ci/content/story/1568692.html?ex_cid=OTC-RSS",
-    "summary": "Tom Curran held his nerve in the final over to deny Mark Chapman who played a superb innings for Strikers",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "Cricket news from Cricinfo.com",
-    "published_at": "2026-12-28T22:15:39+00:00",
-    "collected_at": "2026-12-28T22:34:03.799126+00:00",
-    "trend_score": 4.99,
-    "status": "pending"
-  },
-  {
     "title": "Man Utd starting to play like a Pochettino team - Hart",
     "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
     "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
@@ -528,18 +516,6 @@
     "status": "pending"
   },
   {
-    "title": "Football Daily",
-    "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
-    "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-28T21:55:00+00:00",
-    "collected_at": "2026-12-28T22:34:03.799126+00:00",
-    "trend_score": 1.98,
-    "status": "pending"
-  },
-  {
     "title": "Stokell free to resume career as doping suspension ends",
     "url": "https://www.cricinfo.com/ci/content/story/1568845.html?ex_cid=OTC-RSS",
     "summary": "The Ireland batter served a two-month backdated suspension after testing positive for canrenone",
@@ -816,18 +792,6 @@
     "status": "pending"
   },
   {
-    "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-    "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-    "category": "football",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-28T20:08:37+00:00",
-    "collected_at": "2026-12-28T22:34:03.799126+00:00",
-    "trend_score": 1.93,
-    "status": "pending"
-  },
-  {
     "title": "Everton aiming to have new owners by summer 2027",
     "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
     "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
@@ -1092,6 +1056,18 @@
     "status": "pending"
   },
   {
+    "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+    "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-31T20:39:11+00:00",
+    "collected_at": "2027-01-01T01:15:43.016192+00:00",
+    "trend_score": 1.87,
+    "status": "pending"
+  },
+  {
     "title": "Mackay leaves Hibs amid recruitment restructure",
     "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
     "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
@@ -1140,6 +1116,18 @@
     "status": "pending"
   },
   {
+    "title": "Everton to open talks with Espanyol striker Fernandez",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+    "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-31T20:03:49+00:00",
+    "collected_at": "2027-01-01T01:15:43.016192+00:00",
+    "trend_score": 1.86,
+    "status": "pending"
+  },
+  {
     "title": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
     "url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
     "summary": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
@@ -1173,6 +1161,18 @@
     "published_at": "2026-12-29T14:48:49+00:00",
     "collected_at": "2026-12-29T20:01:53.223262+00:00",
     "trend_score": 1.86,
+    "status": "pending"
+  },
+  {
+    "title": "Black football pioneer Stacey dies aged 82",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+    "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-31T19:48:17+00:00",
+    "collected_at": "2027-01-01T01:15:43.016192+00:00",
+    "trend_score": 1.85,
     "status": "pending"
   },
   {
@@ -1548,6 +1548,18 @@
     "status": "pending"
   },
   {
+    "title": "Football Daily",
+    "url": "https://www.bbc.co.uk/sounds/play/m0035ynj?at_medium=RSS&at_campaign=rss",
+    "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+    "category": "football",
+    "content_type": "story",
+    "source": "BBC Sport",
+    "published_at": "2026-12-31T17:26:00+00:00",
+    "collected_at": "2027-01-01T01:15:43.016192+00:00",
+    "trend_score": 1.78,
+    "status": "pending"
+  },
+  {
     "title": "Transfer sagas and wonder kids - young players to watch in 2027",
     "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
     "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
@@ -1581,18 +1593,6 @@
     "published_at": "2026-12-29T17:30:56+00:00",
     "collected_at": "2026-12-30T05:28:51.905432+00:00",
     "trend_score": 1.67,
-    "status": "pending"
-  },
-  {
-    "title": "Stars thump Hurricanes - Big Bash scorecard",
-    "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263?at_medium=RSS&at_campaign=rss",
-    "summary": "Latest scorecard as Hobart Hurricanes face Melbourne Stars in the Big Bash League.",
-    "category": "cricket",
-    "content_type": "story",
-    "source": "BBC Sport",
-    "published_at": "2026-12-29T00:00:00+00:00",
-    "collected_at": "2026-12-29T12:05:35.964599+00:00",
-    "trend_score": 1.66,
     "status": "pending"
   },
   {
